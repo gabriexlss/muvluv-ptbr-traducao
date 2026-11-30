@@ -11,11 +11,11 @@
     "message": "「Com isso, ninguém vai ter dúvida de que a Tama é a líder do esquadrão!」"
   },
   {
-    "message": "──Hããããããê!?O"
+    "message": "──Hããããããê!?"
   },
   {
     "name": "Takeru",
-    "message": "「Q-Qué!? Qualé, gente, sério!?」"
+    "message": "「Q-Quê!? Qualé, gente, sério!?」"
   },
   {
     "name": "Meiya",
@@ -39,7 +39,7 @@
   },
   {
     "name": "Kei",
-    "message": "「Haveria ficado perfeito se você tivesse acrescentado 'por um dia.'」"
+    "message": "「Teria ficado perfeito se você tivesse acrescentado 'por um dia.'」"
   },
   {
     "name": "Takeru",
@@ -379,7 +379,7 @@
   },
   {
     "name": "Kei",
-    "message": "「Shii... Tá tudo bem agora.」"
+    "message": "「Shh... Tá tudo bem agora.」"
   },
   {
     "name": "Takeru",
@@ -447,7 +447,7 @@
   },
   {
     "name": "Miki",
-    "message": "　──*tique!*"
+    "message": "　──*tremida!*"
   },
   {
     "name": "Chizuru",
@@ -787,7 +787,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Mas se descubrissem que conspiramos para enganar o subsecretário...」"
+    "message": "「...Mas se descobrissem que conspiramos para enganar o subsecretário...」"
   },
   {
     "name": "Takeru",
@@ -855,7 +855,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Embora eu ache as insinuações de Ayamine lamentáveis... deixo-lhes lembrar que o subsecretário é o pai da Tamase. Não deveríamos tentar garantir que o reencontro deles seja feliz?」"
+    "message": "「...Embora eu ache as insinuações de Ayamine lamentáveis... gostaria de lembrá-los que o subsecretário é o pai da Tamase. Não deveríamos tentar garantir que o reencontro deles seja feliz?」"
   },
   {
     "name": "Mikoto",
@@ -1041,7 +1041,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ênfase? Por que não?」"
+    "message": "「Hã? Por que não?」"
   },
   {
     "name": "Meiya",
@@ -1287,7 +1287,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Espera, aquilo não é um navio. É um ônibus espacial de uma figa.」"
+    "message": "「Espera, aquilo não é um navio. É um ônibus espacial daqueles.」"
   },
   {
     "name": "Meiya",
@@ -1404,7 +1404,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Opa,pera aí, entendi!」"
+    "message": "「Opa, pera aí, entendi!」"
   },
   {
     "name": "Mikoto",
@@ -1526,7 +1526,7 @@
   },
   {
     "name": "Marimo",
-    "message": "「...Acho que já entendi o resenhado desse seuplanozinho...」"
+    "message": "「...Acho que já entendi o a ideia desse seu planozinho...」"
   },
   {
     "name": "Takeru",
@@ -1712,7 +1712,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「E-Esperem! Não vayan sozinhos!」"
+    "message": "「E-Esperem! Não vão sozinhos!」"
   },
   {
     "message": "Será que eles vão entrar por aquele portão?"
@@ -1756,7 +1756,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ei! A Kasumi me notoou!!」"
+    "message": "「Ei! A Kasumi me notou!!」"
   },
   {
     "name": "Kasumi",
@@ -1905,7 +1905,7 @@
   },
   {
     "name": "Takeru",
-    "message": "　──*trich!*"
+    "message": "　──*tremida!*"
   },
   {
     "message": "...O seu nome também é Tama, cara."
@@ -2108,7 +2108,7 @@
   },
   {
     "name": "Subsecretário Tamase",
-    "message": "「Ah é, ah é, eu sei. Ouvi dizer que você é igualzinho ao seu pai. Um pouco lerdinha, teimosa e sem um pingo de flexibilidade no corpo.」"
+    "message": "「Ah é, ah é, eu sei. Ouvi dizer que você é igualzinha ao seu pai. Um pouco lerdinha, teimosa e sem um pingo de flexibilidade no corpo.」"
   },
   {
     "name": "Chizuru",
@@ -2182,7 +2182,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Takeru-san... Me ajudeiaaa〜!」"
+    "message": "「Takeru-san... Me ajudaaaa〜!」"
   },
   {
     "name": "Takeru",
@@ -2317,7 +2317,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Paraaaaam!」"
+    "message": "「Pareeeeem!」"
   },
   {
     "name": "Mikoto",
@@ -2497,7 +2497,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Como resultado, o HSST está mergulhando direto na Base de Yokohama. O nos traz até este momento.」"
+    "message": "「Como resultado, o HSST está mergulhando direto na Base de Yokohama. O que nos traz até este momento.」"
   },
   {
     "name": "Takeru",
@@ -2527,7 +2527,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Mas nósnotamos algo enquanto monitorávamos os sistemas de navegação da espaçonave...」"
+    "message": "「Mas nós notamos algo enquanto monitorávamos os sistemas de navegação da espaçonave...」"
   },
   {
     "name": "Yuuko",
@@ -2849,7 +2849,7 @@
   },
   {
     "name": "Miki, Kei e Mikoto",
-    "message": "「──Huuuh!?!?」"
+    "message": "「──Hãããã!?!?」"
   },
   {
     "name": "Meiya",
@@ -2959,7 +2959,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「...Perstem mais quinze minutos e dezenas de milhares morrem. Sabe disso, não sabe?」"
+    "message": "「...Desperdicem mais quinze minutos e dezenas de milhares morrem. Sabe disso, não sabe?」"
   },
   {
     "name": "Miki",
@@ -3046,7 +3046,7 @@
     "message": "「Se isso realmente penetrar vinte metros... vai obliterar completamente tudo uns cinco, talvez seis andares abaixo. E com os explosivos a bordo, a queda vai matar gente muito mais abaixo do que isso.」"
   },
   {
-    "message": "──Hã!?O"
+    "message": "──Hã!?"
   },
   {
     "name": "Mikoto",
@@ -3159,7 +3159,7 @@
   },
   {
     "name": "Miki",
-    "message": "「QElas se chamam saintpaulias... Demoraram uma eternidade para florescer, na verdade... E ficaram doentes há pouco tempo também. Por pouco não morreram...」"
+    "message": "「Elas se chamam saintpaulias... Demoraram uma eternidade para florescer, na verdade... E ficaram doentes há pouco tempo também. Por pouco não morreram...」"
   },
   {
     "name": "Takeru",
@@ -3259,7 +3259,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Você consegue, Tama. Olhaquelas flores. Foi você que ajudou a desabrochar elas, né?」"
+    "message": "「Você consegue, Tama. Olha aquelas flores. Foi você que ajudou a desabrochar elas, né?」"
   },
   {
     "name": "Miki",
@@ -3299,7 +3299,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Mas se você falhar aqui, a base inteira era já era... Essa responsabilidade é muito maior.」"
+    "message": "「Mas se você falhar aqui, a base inteira já era... Essa responsabilidade é muito maior.」"
   },
   {
     "name": "Miki",
@@ -3527,7 +3527,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Eu não sou tão talentosa quanto eles pensam, sabia! A única razão pela qual eu gosto de atirar à distância em primeiro lugar é a adrenalina que sinto ao acertar meu alvo... É por isso que eu me esforçuei tanto!! É tudo fruto de trabalho duro, não de talento!!」"
+    "message": "「Eu não sou tão talentosa quanto eles pensam, sabia! A única razão pela qual eu gosto de atirar à distância em primeiro lugar é a adrenalina que sinto ao acertar meu alvo... É por isso que eu me esforcei tanto!! É tudo fruto de trabalho duro, não de talento!!」"
   },
   {
     "name": "Takeru",
@@ -3551,7 +3551,7 @@
   },
   {
     "name": "Miki",
-    "message": "「As pessoas adoram me dizer o quanto eu sou uma ótima atiradora, mas isso é só porque eu me esforcei para isso! Estas flores estão desabrochando porque eu cuiduei delas!」"
+    "message": "「As pessoas adoram me dizer o quanto eu sou uma ótima atiradora, mas isso é só porque eu me esforcei para isso! Estas flores estão desabrochando porque eu cuidei delas!」"
   },
   {
     "name": "Takeru",
@@ -3690,7 +3690,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Tamase, tudo pronta?」"
+    "message": "「Tamase, tudo pronto?」"
   },
   {
     "name": "Miki",
@@ -3726,7 +3726,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Você tem cinco munições, mas o cano não vai aguentar mais do que três. Se continuar, há chance do Canhão Além do Horizontes explodir.」"
+    "message": "「Você tem cinco munições, mas o cano não vai aguentar mais do que três. Se continuar, há chance do Canhão Além do Horizonte explodir.」"
   },
   {
     "name": "Miki",
@@ -3829,7 +3829,7 @@
     "message": "...Dois..."
   },
   {
-    "message": "...Um...」"
+    "message": "...Um..."
   },
   {
     "name": "Operador",
@@ -4056,7 +4056,7 @@
     "message": "「Wahahahaha! Brincadeira apenas!」"
   },
   {
-    "message": "Caramba... Por uma fração de segundo, senti uma tensão dapesada direcionada a mim."
+    "message": "Caramba... Por uma fração de segundo, senti uma tensão pesada direcionada a mim."
   },
   {
     "name": "Subsecretário Tamase",
@@ -4114,7 +4114,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Ahaha... Mas ele era com certeza um esquisitão. Talvez só tenha parecida significativa porque ele estava de fato falando sério pela primeira vez.」"
+    "message": "「Ahaha... Mas ele era com certeza um esquisitão. Talvez só tenha parecido significativo porque ele estava de fato falando sério pela primeira vez.」"
   },
   {
     "name": "Chizuru",
@@ -4193,14 +4193,14 @@
   },
   {
     "name": "Miki",
-    "message": "「«Não, é só que... eu não teria conseguido sem vocês...»」"
+    "message": "「Não, é só que... eu não teria conseguido sem vocês...」"
   },
   {
     "message": "...Tama."
   },
   {
     "name": "Miki",
-    "message": "「«Eu só consegui porque todos vocês estavam lá para me apoiar! Eu não teria feito isso sozinha!!»」"
+    "message": "「Eu só consegui porque todos vocês estavam lá para me apoiar! Eu não teria feito isso sozinha!!」"
   },
   {
     "name": "Chizuru",
@@ -4208,15 +4208,15 @@
   },
   {
     "name": "Miki",
-    "message": "「«Então não fui só eu... Foi o nosso esquadrão inteiro...»」"
+    "message": "「Então não fui só eu... Foi o nosso esquadrão inteiro...」"
   },
   {
     "name": "Miki",
-    "message": "「«Não... A Professora Kouzuki, a Instrutora Jinguuji, a moça da operadora, os mecânicos e técnicos, e até a Sra. Kyozuka... Todo mundo nesta base a protegeu!»」"
+    "message": "「Não... A Professora Kouzuki, a Instrutora Jinguuji, a moça da operadora, os mecânicos e técnicos, e até a Sra. Kyozuka... Todo mundo nesta base a protegeu!」"
   },
   {
     "name": "Mikoto",
-    "message": "「«Miki-san...»」"
+    "message": "「Miki-san...」"
   },
   {
     "name": "Takeru",
@@ -4244,26 +4244,26 @@
   },
   {
     "name": "Kei",
-    "message": "「«...É.s」"
+    "message": "「...É.」"
   },
   {
     "name": "Chizuru",
-    "message": "「«...Nunca pensei que o Shirogane diria isso ele mesmo.»」"
+    "message": "「...Nunca pensei que o Shirogane diria isso ele mesmo.」"
   },
   {
     "name": "Mikoto",
-    "message": "「«Ainda bem que todos nós ajudamos, de certa forma... apoiando a Miki-san.»」"
+    "message": "「Ainda bem que todos nós ajudamos, de certa forma... apoiando a Miki-san.」"
   },
   {
     "name": "Meiya",
-    "message": "「«Isso é verdade... Todos nós devemos nos sentir honrados...»」"
+    "message": "「Isso é verdade... Todos nós devemos nos sentir honrados...」"
   },
   {
-    "message": "...Afaz."
+    "message": "...Fazer o quê."
   },
   {
     "name": "Miki",
-    "message": "「«É.»」"
+    "message": "「É.」"
   },
   {
     "name": "Takeru",
@@ -4271,38 +4271,38 @@
   },
   {
     "name": "Miki",
-    "message": "「«──Hã!? Hauwhawhah! T-T-T-Takeru-san, seu bobão... Por que você tinha que lembrar eles!?»」"
+    "message": "「──Hã!? Hauwhawhah! T-T-T-Takeru-san, seu bobão... Por que você tinha que lembrar eles!?」"
   },
   {
     "message": "Tenho quase certeza de que eles não tinham esquecido para começo de conversa."
   },
   {
     "name": "Kei",
-    "message": "「«...Ah é... Vamos nessa?»」"
+    "message": "「...Ah é... Vamos nessa?」"
   },
   {
     "name": "Miki",
-    "message": "「«F-Fazer o quê?»」"
+    "message": "「F-Fazer o quê?」"
   },
   {
     "name": "Kei",
-    "message": "「«Dar uma lição nele?»」"
+    "message": "「Dar uma lição nele?」"
   },
   {
     "name": "Takeru",
-    "message": "「«Por que eu!?»」"
+    "message": "「Por que eu!?」"
   },
   {
     "name": "Kei",
-    "message": "「«...Ooh, você está corando. Que nem um tomate.»」"
+    "message": "「...Ooh, você está corando. Que nem um tomate.」"
   },
   {
     "name": "Takeru",
-    "message": "「«Q-Quê!? Tô nada!»」"
+    "message": "「Q-Quê!? Tô nada!」"
   },
   {
     "name": "Miki",
-    "message": "「«Hawawawawa...»」"
+    "message": "「Hawawawawa...」"
   },
   {
     "name": "Kei",
@@ -4333,7 +4333,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Foi a Tama que escreveuquelas coisas!!」"
+    "message": "「Foi a Tama que escreveu aquelas coisas!!」"
   },
   {
     "name": "Meiya, Kei e Mikoto",

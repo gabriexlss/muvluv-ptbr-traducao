@@ -38,7 +38,7 @@
     "message": "...Por que a Sumika não veio me acordar?"
   },
   {
-    "message": "...E O que dizer da Meiya?"
+    "message": "...E o que dizer da Meiya?"
   },
   {
     "message": "Era para elas já estarem aqui..."
@@ -111,7 +111,7 @@
     "message": "Que... porra... é essa?"
   },
   {
-    "message": "Ma-O que aconteceu aqui?"
+    "message": "O-O que aconteceu aqui?"
   },
   {
     "message": "...Caralho."
@@ -158,7 +158,7 @@
     "message": "Não pode ser, mano! Eu não acredito que isso tá acontecendo!!"
   },
   {
-    "message": "É tipo... um daqueles carros esportivos chamativos, quase? POW, ei estou eu! Não dá pra tirar os olhos disso!"
+    "message": "É tipo... um daqueles carros esportivos chamativos, quase? POW, aqui estou eu! Não dá pra tirar os olhos disso!"
   },
   {
     "message": "Também não parece um adereço de filme... De onde será que isso veio?"
@@ -205,7 +205,7 @@
     "message": "...Isso faz de mim uma pessoa ruim?"
   },
   {
-    "message": "Foi mal, Sumika. Sem offense, mas acho que não vou poder te contar sobre este sonho."
+    "message": "Foi mal, Sumika. Sem querer ofender, mas acho que não vou poder te contar sobre este sonho."
   },
   {
     "message": "Aqueles socos dela são rápidos como um raio hoje em dia. Eu realmente não quero que ela me arrebente DE NOVO..."
@@ -345,7 +345,7 @@
     "message": "Eu estava achando que eles seriam mais autoritários, mas na verdade parecem bem amigáveis."
   },
   {
-    "message": "Eles definitivamente passam umavibe de infantaria muito mais convincente quando agem de boa assim... Minha imaginação é melhor do que eu pensava!"
+    "message": "Eles definitivamente passam uma vibe de infantaria muito mais convincente quando agem de boa assim... Minha imaginação é melhor do que eu pensava!"
   },
   {
     "name": "Soldado 2",
@@ -364,7 +364,7 @@
   },
   {
     "name": "Soldado 2",
-    "message": "「Esse cara... não tem o insígnia da unidade.」"
+    "message": "「Esse cara... não tem a insígnia da unidade.」"
   },
   {
     "name": "Soldado 1",
@@ -440,7 +440,7 @@
     "message": "Por que de repente eles estão me tratando como se eu fosse o inimigo?"
   },
   {
-    "message": "Isso não era suposto ser o MEU sonho? Não tô gostando nada de onde isso está indo."
+    "message": "Isso não deveria ser o MEU sonho? Não tô gostando nada de onde isso está indo."
   },
   {
     "name": "Soldado 2",
@@ -459,7 +459,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Tiram as mãos de cima de mim! Parem!」"
+    "message": "「Tirem as mãos de cima de mim! Parem!」"
   },
   {
     "name": "Soldado 1",
@@ -573,7 +573,7 @@
   },
   {
     "name": "Homem",
-    "message": "「...As Convenções de Genebra exigem que tratemos nossos prisioneiros humanamente... mas essa regra é apenas uma ficção jurídica. Ninguém realmente a segue. Mesmo que você morresse, seria apenas mais um cadáver não identificado. Ninguém sequernotaria.」"
+    "message": "「...As Convenções de Genebra exigem que tratemos nossos prisioneiros humanamente... mas essa regra é apenas uma ficção jurídica. Ninguém realmente a segue. Mesmo que você morresse, seria apenas mais um cadáver não identificado. Ninguém sequer notaria.」"
   },
   {
     "name": "Voz",
@@ -846,7 +846,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「... vejamos... Kouzuki Yuuko. Professora de física da Academia Hakuryo Hiiragi... Regência: Terceiro ano, Turma D.」"
+    "message": "「...Vejamos... Kouzuki Yuuko. Professora de física da Academia Hakuryo Hiiragi... Regência: Terceiro ano, Turma D.」"
   },
   {
     "name": "Yuuko",
@@ -914,7 +914,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Quer você aceite ou não, bem... você não tem muito escolha quanto a isso...」"
+    "message": "「Quer você aceite ou não, bem... você não tem muita escolha quanto a isso...」"
   },
   {
     "name": "Takeru",
@@ -950,7 +950,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Qu-Do que você tá falando?」"
+    "message": "「D-Do que você tá falando?」"
   },
   {
     "name": "Yuuko",
@@ -1147,7 +1147,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Com que país? A gente tá ganhan-do!?」"
+    "message": "「Com que país? A gente tá ganhando!?」"
   },
   {
     "name": "Yuuko",
@@ -1178,7 +1178,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「A Coalizão das Nações do Sudeste Asiático executou uma operação para recapturar este território algum time atrás e conseguiu retirá-lo do inimigo... mas os sacrifícios foram enormes.」"
+    "message": "「A Coalizão das Nações do Sudeste Asiático executou uma operação para recapturar este território algum tempo atrás e conseguiu retirá-lo do inimigo... mas os sacrifícios foram enormes.」"
   },
   {
     "name": "Takeru",
@@ -1241,7 +1241,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Êin? Ah... Bem, ahm... Tanques e caças... Eu acho?」"
+    "message": "「Hã? Ah... Bem, ahm... Tanques e caças... Eu acho?」"
   },
   {
     "name": "Yuuko",
@@ -1269,7 +1269,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Entendo... Com razão você é tão magrela...」"
+    "message": "「Entendo... Com razão você é tão magrelo...」"
   },
   {
     "name": "Takeru",
@@ -1662,7 +1662,7 @@
   },
   {
     "name": "Yuuko",
-    "message": "「...Isso é 'sério'. Entedeu?」"
+    "message": "「...Isso é 'sério'. Entendeu?」"
   },
   {
     "name": "Takeru",
@@ -1959,7 +1959,7 @@
     "message": "A Tama está me chamando de \"Shirogane-san\"..."
   },
   {
-    "message": "Isso parece Tão estranho."
+    "message": "Isso parece tão estranho."
   },
   {
     "name": "Takeru",
@@ -2037,7 +2037,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「De fato. No entanto, há vários PXs nesta base. Este é simplesmente aquele ao qual nosso esquadrão foi assigned— quero dizer, alocado.」"
+    "message": "「De fato. No entanto, há vários PXs nesta base. Este é simplesmente aquele ao qual nosso esquadrão foi designado— quero dizer, alocado.」"
   },
   {
     "name": "Takeru",
@@ -2601,7 +2601,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Este...」"
+    "message": "「Er...」"
   },
   {
     "name": "Meiya",
@@ -2640,7 +2640,7 @@
     "message": "「As pessoas conseguem realizar coisas incríveis quando têm um propósito condutor. Conseguem até superar obstáculos perigosos.」"
   },
   {
-    "message": "Um propósito, an...?"
+    "message": "Um propósito, hã...?"
   },
   {
     "name": "Meiya",

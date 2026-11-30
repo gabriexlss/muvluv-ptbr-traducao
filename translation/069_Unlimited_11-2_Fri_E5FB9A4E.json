@@ -21,7 +21,7 @@
     "message": "Quem diabos é!? Não enche a paciência a essa hora..."
   },
   {
-    "message": "Urgh! Droga, Mikoto! Como é que você ficou Tão bom no Valgern-On enquanto eu estava fora!?"
+    "message": "Urgh! Droga, Mikoto! Como é que você ficou tão bom no Valgern-On enquanto eu estava fora!?"
   },
   {
     "message": "Eu nunca vou aceitar isso!!"
@@ -30,7 +30,7 @@
     "message": "Nem em um milhão de anos!! Exijo revanche!"
   },
   {
-    "message": "*squish*"
+    "message": "*aperto*"
   },
   {
     "message": "Hm? O que é isso?"
@@ -113,7 +113,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Idiota. Quem em Sã consciência ia querer tocar nessas coisas!? Você tem noção de que estamos falando de VOCÊ, né!?」"
+    "message": "「Idiota. Quem em sã consciência ia querer tocar nessas coisas!? Você tem noção de que estamos falando de VOCÊ, né!?」"
   },
   {
     "name": "Sumika",
@@ -141,11 +141,11 @@
   },
   {
     "name": "Sumika",
-    "message": "「Aiúuuul!!!」"
+    "message": "「Aiaiaiii!!!」"
   },
   {
     "name": "Takeru",
-    "message": "「Desde quando você ficou toda toda desse jeito!? Hein!? Tem muita audácia falando Comigo assim, sua pirralha!」"
+    "message": "「Desde quando você ficou toda toda desse jeito!? Hein!? Tem muita audácia falando comigo assim, sua pirralha!」"
   },
   {
     "name": "Sumika",
@@ -153,7 +153,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Foi você quem me deu um soco na cara!\nEu achei de verdade que ia bateras botas!\nIsso é só troco.」"
+    "message": "「Foi você quem me deu um soco na cara!\nEu achei de verdade que ia bater as botas!\nIsso é só troco.」"
   },
   {
     "name": "Sumika",
@@ -281,10 +281,10 @@
     "message": "É bem fofo quando ela acena tchau com aquelas mãozinhas delicadas..."
   },
   {
-    "message": "O será que ela estava fazendo naquele lugar assustador ontem?"
+    "message": "O que será que ela estava fazendo naquele lugar assustador ontem?"
   },
   {
-    "message": "Enfim... Faz tempo desde a última vez sonhei com a Sumika desse jeito. Acho que há uma diferença entre achar que alguém está \"desaparecido\"... e saber que essa pessoa nem sequer existe..."
+    "message": "Enfim... Faz tempo desde a última vez que sonhei com a Sumika desse jeito. Acho que há uma diferença entre achar que alguém está \"desaparecido\"... e saber que essa pessoa nem sequer existe..."
   },
   {
     "message": "Caramba, isso me traz lembranças. A esta altura, ela provavelmente ainda estaria dormindo... e babando na própria poça..."
@@ -387,7 +387,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Você sério que não entendeu!?」"
+    "message": "「Fala sério que você não entendeu!?」"
   },
   {
     "name": "Miki",
@@ -472,7 +472,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Aiiaiiiiii!!!」"
+    "message": "「Aiaiaiiiii!!!」"
   },
   {
     "name": "Mikoto",
@@ -543,7 +543,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Tendo um último ponto para revisar.」"
+    "message": "「Temos um último ponto para revisar.」"
   },
   {
     "name": "Takeru",
@@ -613,7 +613,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Depois, você precisa afrouxar as roupas deles. E, se a cabeça não estiver ferida, deitá-los para que o sangue chegue ao cérebro. Também é crucial mantê-los aquecidos para que a temperatura corporal não despenca.」"
+    "message": "「Depois, você precisa afrouxar as roupas deles. E, se a cabeça não estiver ferida, deitá-los para que o sangue chegue ao cérebro. Também é crucial mantê-los aquecidos para que a temperatura corporal não despenque.」"
   },
   {
     "name": "Takeru",
@@ -675,7 +675,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Espera, o quê!?\nPor que você tá deitado!?」"
+    "message": "「Espera, o quê!?\nPor que você tá deitada!?」"
   },
   {
     "name": "Mikoto",
@@ -747,7 +747,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Que diachos você achava que tava fazendo agorinha pouco? Essas habilidades podem significar a diferença entre a vida e a morte!」"
+    "message": "「Que diachos você achava que tava fazendo agora há pouco? Essas habilidades podem significar a diferença entre a vida e a morte!」"
   },
   {
     "name": "Takeru",
@@ -821,11 +821,11 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Ê?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Chizuru",
-    "message": "「Mas o que estamos fazendo lá dentro? Isso é primeiros socorros. Não tem nada a ver com as suas fantasias absurdas e juvenil!」"
+    "message": "「Mas o que estamos fazendo lá dentro? Isso é primeiros socorros. Não tem nada a ver com as suas fantasias absurdas e juvenis!」"
   },
   {
     "message": "A Representante tem razão..."
@@ -898,7 +898,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Por favor... Se vocês estiverem dispopostas a confiar em mim com alguma coisa, que seja nisso.」"
+    "message": "「Por favor... Se vocês estiverem dispostas a confiar em mim com alguma coisa, que seja nisso.」"
   },
   {
     "name": "Chizuru",
@@ -937,7 +937,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Ê?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Chizuru",
@@ -953,7 +953,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Ê?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Chizuru",
@@ -968,7 +968,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「...Você tá Tão... obediente. Tá me dando arrepios...」"
+    "message": "「...Você tá tão... obediente. Tá me dando arrepios...」"
   },
   {
     "name": "Takeru",
@@ -1122,7 +1122,7 @@
   },
   {
     "name": "Kyozuka",
-    "message": "「tá comendo o suficiente?」"
+    "message": "「Tá comendo o suficiente?」"
   },
   {
     "name": "Takeru",
@@ -1130,19 +1130,19 @@
   },
   {
     "name": "Kyozuka",
-    "message": "「pensando bem, tá?」"
+    "message": "「Pensando bem, tá?」"
   },
   {
     "name": "Takeru",
-    "message": "「d-direito...」"
+    "message": "「D-Direito...」"
   },
   {
     "name": "Kyozuka",
-    "message": "「assim. A partir de agora, Takeru, você vem pegar sua comida comigo.」"
+    "message": "「Assim. A partir de agora, Takeru, você vem pegar sua comida comigo.」"
   },
   {
     "name": "Takeru",
-    "message": "「ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kyozuka",
@@ -1150,46 +1150,46 @@
   },
   {
     "name": "Takeru",
-    "message": "「-Sim, senhora!」"
+    "message": "「S-Sim, senhora!」"
   },
   {
     "name": "Kyozuka",
-    "message": "「uer que seja, já tá quase na hora do jantar. Vai lá sentar e esperar um pouco.」"
+    "message": "「Seja como for, já tá quase na hora do jantar. Vai lá sentar e esperar um pouco.」"
   },
   {
     "name": "Takeru",
-    "message": "「ando há de errado com aquela mulher...?」"
+    "message": "「O-O que há de errado com aquela mulher...?」"
   },
   {
     "name": "Chizuru",
-    "message": "「quela era a sargento-ajudante interina Shizue Kyozuka. Ela é a responsável pela cozinha de todos os soldados.」"
+    "message": "「Aquela era a sargento-ajudante interina Shizue Kyozuka. Ela é a responsável pela cozinha de todos os soldados.」"
   },
   {
     "name": "Takeru",
-    "message": "「argento-ajudante' interina?」"
+    "message": "「'Sargento-ajudante' interina?」"
   },
   {
     "name": "Chizuru",
-    "message": "「Kyozuka não faz parte dos militares, ela é uma civil. Sob as Leis Especiais de Guerra, ela tem direito a uma patente provisória.」"
+    "message": "「A Kyozuka-san não faz parte dos militares, ela é uma civil. Sob as Leis Especiais de Guerra, ela tem direito a uma patente provisória.」"
   },
   {
     "name": "Mikoto",
-    "message": "「as, basicamente, ela é a tia da merenda.」"
+    "message": "「Mas, basicamente, ela é a tia da merenda.」"
   },
   {
     "name": "Takeru",
-    "message": "「udo bem, mas mesmo que ela SEJA só 'interina'... não acham que vocês foram informal demais com ela?」"
+    "message": "「Tudo bem, mas mesmo que ela SEJA só 'interina'... não acham que vocês foram informais demais com ela?」"
   },
   {
     "message": "Pelo que eu aprendi na aula... um sargento-ajudante está um nível acima de um sargento."
   },
   {
     "name": "Chizuru",
-    "message": "「imagino que sim... Mas essa é só a personalidade da Sargento-Ajudante Kyozuka.」"
+    "message": "「Imagino que sim... Mas essa é só a personalidade da Sargento-Ajudante Kyozuka.」"
   },
   {
     "name": "Miki",
-    "message": "「a é super gentil e confiável. Não é, Ayamine-san? Ela cuida muito bem de você, né?」"
+    "message": "「Ela é super gentil e confiável. Não é, Ayamine-san? Ela cuida muito bem de você, né?」"
   },
   {
     "name": "Kei",
@@ -1197,7 +1197,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「ê? Tem alguma coisa que você quer contar pra turma?」"
+    "message": "「Hã? Tem alguma coisa que você quer contar pra turma?」"
   },
   {
     "name": "Meiya",
@@ -1209,7 +1209,7 @@
   },
   {
     "name": "Miki",
-    "message": "「ove esconder.」"
+    "message": "「Não adianta esconder.」"
   },
   {
     "name": "Kei",
@@ -1217,7 +1217,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Você está sempre exigindo tanto do seu corpo, Kei-san. É mais do que natural que siba fome!」"
+    "message": "「Você está sempre exigindo tanto do seu corpo, Kei-san. É mais do que natural que sinta fome!」"
   },
   {
     "name": "Chizuru",
@@ -1229,7 +1229,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Você não é um pouco velho para isso?」"
+    "message": "「Você não é um pouco velha para isso?」"
   },
   {
     "name": "Mikoto",
@@ -1260,7 +1260,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「... Idiota.」"
+    "message": "「...Idiota.」"
   },
   {
     "name": "Takeru",
@@ -1276,7 +1276,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Mikoto",
@@ -1330,7 +1330,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Ah, 'esgueirar-se'...?»」"
+    "message": "「Ah, 'esgueirar-se'...?」"
   },
   {
     "message": "Eu acho que ela foi bem descarada quanto a isso..."
@@ -1353,7 +1353,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Aaaaaeee...」"
+    "message": "「Hãããã...」"
   },
   {
     "message": "Acho que eu até conseguiria forçar a barra... Mas eu ando meio acostumado com porções menores ultimamente..."
@@ -1466,7 +1466,7 @@
   },
   {
     "name": "Takeru",
-    "message": " ──*mastiga* *mastiga* *mastiga* *mastiga* *mastiga* *mastiga*"
+    "message": "──*mastiga* *mastiga* *mastiga* *mastiga* *mastiga* *mastiga*"
   },
   {
     "name": "Mikoto",
@@ -1509,7 +1509,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Você é Tão malvado comigo...」"
+    "message": "「Você é tão malvado comigo...」"
   },
   {
     "name": "Meiya",
@@ -1580,7 +1580,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Ê?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Meiya",
@@ -1728,7 +1728,7 @@
   },
   {
     "name": "Kei",
-    "message": "「Não, não resume.quelas minas terrestres no final pegaram a gente porque estávamos seguindo as SUAS ordens...」"
+    "message": "「Não, não resume. Aquelas minas terrestres no final pegaram a gente porque estávamos seguindo as SUAS ordens...」"
   },
   {
     "name": "Chizuru",
@@ -1852,7 +1852,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Então,peraí, deixa ver se eu entendi. Você tá querendo dizer que, mesmo sabendo que as ordens tão erradas, os soldados devem segui-las à risca?」"
+    "message": "「Então, peraí, deixa ver se eu entendi. Você tá querendo dizer que, mesmo sabendo que as ordens tão erradas, os soldados devem segui-las à risca?」"
   },
   {
     "name": "Chizuru",
@@ -1892,7 +1892,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ora, desculiiipe.」"
+    "message": "「Ora, desculpeee.」"
   },
   {
     "name": "Chizuru",
@@ -1939,7 +1939,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Vocês sério que não vêem problema nenhum nisso tudo?」"
+    "message": "「Fala sério, vocês não veem problema nenhum nisso tudo?」"
   },
   {
     "name": "Meiya",
@@ -2120,7 +2120,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Mikoto",
@@ -2534,7 +2534,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Você estava zombando de mim agora pouco?」"
+    "message": "「...Você estava zombando de mim agora há pouco?」"
   },
   {
     "name": "Miki",
@@ -2566,7 +2566,7 @@
   },
   {
     "name": "Kei",
-    "message": "「... Cho-choo.」"
+    "message": "「...Cha-to.」"
   },
   {
     "name": "Takeru",
@@ -2746,7 +2746,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Yuuko",
@@ -2789,10 +2789,10 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Vai saber... Talvez ela ache que você seja um bom passa-tempo novo.」"
+    "message": "「Vai saber... Talvez ela ache que você seja um bom passatempo novo.」"
   },
   {
-    "message": "Passa-tempo...? Fala sério...?"
+    "message": "Passatempo...? Fala sério...?"
   },
   {
     "name": "Yuuko",
@@ -2847,7 +2847,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",
@@ -2859,7 +2859,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Parece até que você tá protejendo essa coisa.」"
+    "message": "「Parece até que você tá protegendo essa coisa.」"
   },
   {
     "name": "Kasumi",
@@ -2898,7 +2898,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",
@@ -2906,7 +2906,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",
@@ -2935,7 +2935,7 @@
     "message": "......"
   },
   {
-    "message": "Bom, isso tá meio constrangedor. Mais eu não posso simplesmente ir embora agora."
+    "message": "Bom, isso tá meio constrangedor. Mas eu não posso simplesmente ir embora agora."
   },
   {
     "message": "Seria o mesmo que dizer que ela é chata só porque não tem nada sobre o que conversar."
@@ -2952,7 +2952,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*um susto!*"
+    "message": "──*susto!*"
   },
   {
     "name": "Takeru",
@@ -2978,7 +2978,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",
@@ -3008,7 +3008,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Ê?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Kasumi",
@@ -3046,7 +3046,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*balançar-balançar*"
+    "message": "──*balança a cabeça*"
   },
   {
     "name": "Takeru",
@@ -3066,7 +3066,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Isso aí. Viu? Você consegue se se esforçar! Agora vou tentar escrever seu nome.」"
+    "message": "「Isso aí. Viu? Você consegue se esforçar! Agora vou tentar escrever seu nome.」"
   },
   {
     "message": "Humm... Beleza, então Yashiro deve ser assim... Mas Kasumi podia ser com um ou dois kanji. Só que não lembro o kanji de um caractere só."
@@ -3102,7 +3102,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",
@@ -3151,7 +3151,7 @@
   },
   {
     "name": "Kasumi",
-    "message": " ──*aceno*"
+    "message": "──*aceno*"
   },
   {
     "name": "Takeru",

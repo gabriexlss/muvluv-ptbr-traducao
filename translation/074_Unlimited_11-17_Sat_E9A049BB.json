@@ -3,7 +3,7 @@
     "message": "Unlimited 17/11 (Sáb)"
   },
   {
-    "message": "Umas férias, é...? Nem me digas. Não creio que não vi isto a vir... Sinto-me um idiota por ter criado expectativas."
+    "message": "Umas férias, é...? Nem me diga. Não acredito que não vi isso chegando... Me sinto um idiota por ter criado expectativas."
   },
   {
     "message": "Esquece, EU SOU um idiota."
@@ -12,16 +12,16 @@
     "message": "Quer dizer, isto é uma ilha tropical, tal como ela disse."
   },
   {
-    "message": "Mas quem é o filho da puta que vai para um local de férias num submarino?\nAinda que não haja onde atracar aqui, podíamos ter vindo a nado num bote. Mas não, tinham de nos disparar para fora nestes tubos pequeninos..."
+    "message": "Mas quem é o filho da puta que vai para um local de férias num submarino?\nMesmo que não dê para atracar aqui, a gente podia ter vindo num bote salva-vidas. Mas não, tinham que disparar a gente nesses tubinhos..."
   },
   {
-    "message": "Onde é que eles têm a cabeça para chamar a isto \"Veículos de Entrega de Mergulhadores\"? Não são nada mais do que torpedos humanos!"
+    "message": "Onde é que eles tavam com a cabeça pra chamar isso de \"Veículos de Entrega de Mergulhadores\"? Não são nada mais do que torpedos humanos!"
   },
   {
-    "message": "Quando nos dispararam para fora, abanou tanto que quase mandei o almoço todo abaixo... Que maneira divertida de começar o dia..."
+    "message": "Quando dispararam a gente, sacudiu tanto que quase botei o almoço todo pra fora... Que maneira divertida de começar o dia..."
   },
   {
-    "message": "*suspiro*... Portanto, este é o lendário exercício de Avaliação Abrangente de Habilidades de Combate... A sério que não estava à espera..."
+    "message": "*suspiro*... Então esse é o lendário exercício de Avaliação Abrangente de Habilidades de Combate... Sério mesmo que eu não esperava por essa..."
   },
   {
     "message": "...Hm?"
@@ -33,7 +33,7 @@
     "message": "Entendido..."
   },
   {
-    "message": "Ainda bem, finalmente estamos livres destas latas de sardinha horríveis..."
+    "message": "Graças a Deus, finalmente saímos dessas latas de sardinha horríveis..."
   },
   {
     "message": "Espera aí um segundo. Eles não fizeram exatamente isto em Rebel Gear Squalid?"
@@ -49,7 +49,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「*ofjo*...*ofjo*...」"
+    "message": "「*arf*... *arf*...」"
   },
   {
     "message": "Não que interesse para nada... mas..."
@@ -59,34 +59,34 @@
   },
   {
     "name": "Takeru",
-    "message": "「*ofjo*...*ofjo*...」"
+    "message": "「*arf*... *arf*...」"
   },
   {
-    "message": "Mas ter de... cavar buracos para esconder os submersíveis... é francamente brutal."
+    "message": "Mas ter que... cavar buracos para esconder os submersíveis... é francamente brutal."
   },
   {
     "name": "Takeru",
-    "message": "「*ofjo*...*ofjo*...」"
+    "message": "「*arf*... *arf*...」"
   },
   {
-    "message": "Oh, Squalid Drake... És mesmo uma valente.\nFazes tudo o que te peço sem uma única palavra de queixa..."
+    "message": "Oh, Squalid Drake... Você é mesmo guerreiro.\nFaz tudo o que eu peço sem reclamar uma única vez..."
   },
   {
     "message": "Desculpa ter abusado tanto de ti..."
   },
   {
     "name": "Takeru",
-    "message": "「*ofjo*...*respiração afegada*...」"
+    "message": "「*arf*... *ofegante*...」"
   },
   {
-    "message": "Missões furtivas dam uma trabalho do caraças, meu..."
+    "message": "Missões furtivas dão um trabalho do caramba, cara..."
   },
   {
     "message": "Não é como se eu fosse mesmo membro dos SOCKSHOUND, sabe?!"
   },
   {
     "name": "Chizuru",
-    "message": "「Temos de avançar para o ponto de encontro antes do amanhecer. Vamos receber as nossas ordens lá.」"
+    "message": "「Temos que avançar para o ponto de encontro antes do amanhecer. Vamos receber nossas ordens lá.」"
   },
   {
     "name": "Garotas",
@@ -119,10 +119,10 @@
   },
   {
     "name": "Yuuko",
-    "message": "「Oh, finalmente chegaram? Demoraram o suficiente! Ora bem. Vamos começar, sim?」"
+    "message": "「Ah, finalmente chegaram? Demoraram bastante! Pois bem. Vamos começar?」"
   },
   {
-    "message": "Que raio você está planejando \"começar\" com uma roupa dessas?!"
+    "message": "Que diabos você tá planejando \"começar\" com uma roupa dessas?!"
   },
   {
     "name": "Yuuko",
@@ -239,13 +239,13 @@
   },
   {
     "name": "Marimo",
-    "message": "「Após 144 horas, o helicóptero de resgate decolará do ponto de evacuação designado, com ou vocês ou sem vocês.\n...Essa é toda a informação que vocês têm no momento.」"
+    "message": "「Após 144 horas, o helicóptero de resgate decolará do ponto de evacuação designado, com vocês ou sem vocês.\n...Essa é toda a informação que vocês têm no momento.」"
   },
   {
     "message": "144 horas? Então temos seis dias, hein..."
   },
   {
-    "message": "Vamos ter que dar a volta nesta ilha em seis dias... Não sei se isso é muito tempo, ou se é mal o suficiente."
+    "message": "Vamos ter que dar a volta nesta ilha em seis dias... Não sei se isso é muito tempo, ou se mal dá pro gasto."
   },
   {
     "name": "Marimo",
@@ -268,7 +268,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「C-Coming!」"
+    "message": "「J-Já vou!」"
   },
   {
     "name": "Mikoto",
@@ -314,21 +314,21 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Huh?」"
+    "message": "「...Hã?」"
   },
   {
     "message": "Como diabos eu vou saber disso...?"
   },
   {
     "name": "Takeru",
-    "message": "「Se eu tivesse que adivinhar... Uns dois klicks, talvez?」"
+    "message": "「Se eu tivesse que adivinhar... Uns dois quilômetros, talvez?」"
   },
   {
     "message": "Foi essa a distância que pareceu, pelo menos."
   },
   {
     "name": "Chizuru",
-    "message": "「Certo... Eu diria que uns 2,2 klicks.\nUse isso como sua unidade básica de medida.」"
+    "message": "「Certo... Eu diria que uns 2,2 quilômetros.\nUse isso como sua unidade básica de medida.」"
   },
   {
     "name": "Takeru",
@@ -509,7 +509,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Chizuru",
@@ -585,7 +585,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Q-Vocês vão abandonar a gente?」"
+    "message": "「V-Vocês vão abandonar a gente?」"
   },
   {
     "name": "Chizuru",
@@ -640,11 +640,11 @@
     "message": "Nossa querida Mikoto, uma verdadeira especialista em sobrevivência..."
   },
   {
-    "message": "É disso que eu estou falando!\nEssa é a Ele-koto de quem eu me lembro!"
+    "message": "É disso que eu estou falando!\nEsse é o Ele-koto de quem eu me lembro!"
   },
   {
     "name": "Mikoto",
-    "message": "「Ei, olha onde pisas, tá?」"
+    "message": "「Ei, olha onde pisa, tá?」"
   },
   {
     "message": "Exceto... que ela é mulher. Neste mundo, pelo menos..."
@@ -670,14 +670,14 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Pode haver Minas terrestres com gatilho sonoro por aqui. A gente tem que tomar mais cuidado.」"
+    "message": "「Pode haver minas terrestres com gatilho sonoro por aqui. A gente tem que tomar mais cuidado.」"
   },
   {
     "name": "Takeru",
     "message": "「...E-Eu já sabia. Não precisa me lembrar...」"
   },
   {
-    "message": "Cara, bem a pensar nisso..."
+    "message": "Cara, parando pra pensar nisso..."
   },
   {
     "message": "Parece um desperdício enorme usar toda essa natureza só para treinamento."
@@ -701,10 +701,10 @@
     "message": "M-Merda..."
   },
   {
-    "message": "Ficar totalmente sozinho no mato com ela... é ainda mais estranho do tipo que eu imaginava."
+    "message": "Ficar totalmente sozinho no mato com ela... é ainda mais estranho do que eu imaginava."
   },
   {
-    "message": "Quer dizer, se fossem a Meiya ou a Representante, eu nem ligaria para essa gaguejeira nervosa, mas... Nnngh..."
+    "message": "Quer dizer, se fossem a Meiya ou a Representante, eu nem ligaria para essa gagueira nervosa, mas... Nnngh..."
   },
   {
     "name": "Mikoto",
@@ -749,11 +749,11 @@
   },
   {
     "name": "Takeru",
-    "message": "「Q-Qual é a sua problematica!?」"
+    "message": "「Q-Qual é o seu problema!?」"
   },
   {
     "name": "Mikoto",
-    "message": "「Silêncio!\n...Agora, recuem devagar.」"
+    "message": "「Silêncio!\n...Agora, recua devagar.」"
   },
   {
     "name": "Takeru",
@@ -778,7 +778,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Viram? Era uma armadilha.」"
+    "message": "「Viu? Era uma armadilha.」"
   },
   {
     "name": "Takeru",
@@ -823,7 +823,7 @@
     "message": "Não me faça escolher entre armadilhas e armadilhas de \"tetas\"!"
   },
   {
-    "message": "Ele diz pra tomar cuidado, mas... com o quê? Espinhos ou sei lá o quê? Pffffff."
+    "message": "Ela diz pra tomar cuidado, mas... com o quê? Espinhos ou sei lá o quê? Pffffff."
   },
   {
     "name": "Takeru",
@@ -860,7 +860,7 @@
     "message": "「......」"
   },
   {
-    "message": "Ma-Mas que raio é isso...? Uma bola? Foi essa joça que voou na minha direção agora pouco?"
+    "message": "Ma-Mas que raio é isso...? Uma bola? Foi essa joça que voou na minha direção agora há pouco?"
   },
   {
     "message": "...Caralho, essa merda é dura pra caramba! Se isso tivesse me atingido na cabeça, meus miolos estariam espalhados pelo chão da selva agora mesmo!!"
@@ -871,18 +871,18 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Huh?」"
+    "message": "「...Hã?」"
   },
   {
     "name": "Mikoto",
     "message": "「Você não reparou? Esta ilha está tipo, entupida de armadilhas.」"
   },
   {
-    "message": "...pera, sério?"
+    "message": "...Espera, sério?"
   },
   {
     "name": "Mikoto",
-    "message": "「Esta não foi Tão mal, mas aposto que há muitas outras bem mais letais de onde essa veio.」"
+    "message": "「Esta não foi tão mal, mas aposto que há muitas outras bem mais letais de onde essa veio.」"
   },
   {
     "name": "Takeru",
@@ -934,7 +934,7 @@
     "message": "Então isso são os trópicos, hein..."
   },
   {
-    "message": "Insetos estúpida e coloridamente espalhados por essa joça toda..."
+    "message": "Insetos estupidamente coloridos espalhados por essa joça toda..."
   },
   {
     "message": "E por cima de tudo, tem um cheiro desgraçado de mer—"
@@ -987,7 +987,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ê?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Mikoto",
@@ -1041,7 +1041,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Bem, veja bem, tenho quase certeza de que vai ter ainda mais armadilhas DAqui pra frente. E nem eu vou conseguir desarmar todas assim que cair a noite.」"
+    "message": "「Bem, veja bem, tenho quase certeza de que vai ter ainda mais armadilhas daqui pra frente. E nem eu vou conseguir desarmar todas assim que cair a noite.」"
   },
   {
     "name": "Takeru",
@@ -1053,7 +1053,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「O que também acabaria afetando a gente, obviamente. A gente não quer que eles fiquem em alerta máximo por mais tempo do que o necessário, Sabe?」"
+    "message": "「O que também acabaria afetando a gente, obviamente. A gente não quer que eles fiquem em alerta máximo por mais tempo do que o necessário, sabe?」"
   },
   {
     "name": "Takeru",
@@ -1091,7 +1091,7 @@
     "message": "...Por que eu não consigo olhar nos olhos dele quando a gente conversa?"
   },
   {
-    "message": "Sim, senhor"
+    "message": "Sim, senhora"
   },
   {
     "message": "Aff, tanto faz"

@@ -80,7 +80,7 @@
   },
   {
     "name": "Sumika",
-    "message": "「Mesmo se você correr de volta para cá, eu não vou te salvar dessa. Entitiu?」"
+    "message": "「Mesmo se você correr de volta para cá, eu não vou te salvar dessa. Entendeu?」"
   },
   {
     "name": "Takeru",
@@ -269,7 +269,7 @@
   },
   {
     "name": "Takahashi",
-    "message": "「Não estou falando com você. Importaria-se de ficar em silêncio?」"
+    "message": "「Não estou falando com você. Você se importaria de ficar em silêncio?」"
   },
   {
     "name": "Takeru",
@@ -307,7 +307,7 @@
     "message": "Ah... Isso é... O anel da Meiya."
   },
   {
-    "message": "A que ela deixou em cima da minha mesa...!?"
+    "message": "O que ela deixou em cima da minha mesa...!?"
   },
   {
     "name": "Takeru",
@@ -433,7 +433,7 @@
     "message": "...Finalmente... finalmente... eu me lembrei do meu laço com a Meiya..."
   },
   {
-    "message": "...Eu finalmente entendi meus próprios sentimientos..."
+    "message": "...Eu finalmente entendi meus próprios sentimentos..."
   },
   {
     "name": "Tsukuyomi",
@@ -460,7 +460,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「──Me solta! O que você importa com isso!?」"
+    "message": "「──Me solta! O que você tem a ver com isso!?」"
   },
   {
     "name": "Takahashi",
@@ -494,7 +494,7 @@
     "message": "────Ah."
   },
   {
-    "message": "...Eu faço a menor ideia."
+    "message": "...Eu não faço a menor ideia."
   },
   {
     "name": "Kamiyo",
@@ -581,7 +581,7 @@
     "message": "Entendo... Haha... Então ela deu o anel para você, Takeru-sama..."
   },
   {
-    "message": "Umm... Tsukuyomi-san?"
+    "message": "Hã... Tsukuyomi-san?"
   },
   {
     "message": "Por favor, me perdoe... Eu estou apenas... extremamente feliz."
@@ -689,7 +689,7 @@
     "message": "──O que isso tem a ver com alguma coisa!?"
   },
   {
-    "message": "──Eh!?"
+    "message": "──Hã!?"
   },
   {
     "message": "...Meu Deus. Vocês, ricos, são todos iguais... tratando plebeus como brinquedos. Vocês não dão a mínima para mim ou para o que eu sinto, dão?"
@@ -717,7 +717,7 @@
   },
   {
     "name": "Takahashi",
-    "message": "「──Tsukuyomi. Peço desculpas por interromper em uma parte tão empolgante da conversa, mais chegaremos aos portões em breve.」"
+    "message": "「──Tsukuyomi. Peço desculpas por interromper em uma parte tão empolgante da conversa, mas chegaremos aos portões em breve.」"
   },
   {
     "name": "Tsukuyomi",
@@ -753,7 +753,7 @@
   },
   {
     "name": "Locutor de Segurança",
-    "message": "「Um veículo motorizado não autorizado invadiu o portão da frente! Impelem imediatamente um esquadrão da Guarda Imperial! Repito...」"
+    "message": "「Um veículo motorizado não autorizado invadiu o portão da frente! Enviem imediatamente um esquadrão da Guarda Imperial! Repito...」"
   },
   {
     "name": "Locutor de Segurança",
@@ -980,7 +980,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Não, é que... A Meiya ainda não é a cabeça da família... então eu tive a impressão de que não funcionaria...」"
+    "message": "「Não, é que... A Meiya ainda não é a chefe da família... então eu tive a impressão de que não funcionaria...」"
   },
   {
     "name": "Sacerdote",
@@ -1104,7 +1104,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「Não posso confiar em palavras tão impulsivas! Como líder da família, estarias a abdicar de todas as liberdades de que desfrutas agora!!」"
+    "message": "「Não posso confiar em palavras tão impulsivas! Como líder da família, você estaria abrindo mão de todas as liberdades de que desfruta agora!!」"
   },
   {
     "name": "Takeru",
@@ -1112,15 +1112,15 @@
   },
   {
     "name": "Meiya",
-    "message": "「Terás de arcar com a responsabilidade de toda a família Mitsurugi!! Milhões de vidas repousarão sobre os teus ombros!!」"
+    "message": "「Você terá que arcar com a responsabilidade de toda a família Mitsurugi!! Milhões de vidas repousarão sobre os seus ombros!!」"
   },
   {
     "name": "Takeru",
-    "message": "「Olha, consegui tirar-te daquela gruta. Tenho quase a certeza de que consigo lidar com isso.」"
+    "message": "「Olha, consegui te tirar daquela caverna. Tenho quase certeza de que consigo lidar com isso.」"
   },
   {
     "name": "Meiya",
-    "message": "「...Tolo!\n──Estou a falar a sério...」"
+    "message": "「...Tolo!\n──Estou falando sério...」"
   },
   {
     "name": "Takeru",
@@ -1128,19 +1128,19 @@
   },
   {
     "name": "Meiya",
-    "message": "「Então és um insensato! Não percebes nada!」"
+    "message": "「Então você é um insensato! Não entende nada!」"
   },
   {
     "name": "Takeru",
-    "message": "「Estou disposto a deitar tudo a perder para te ter!!」"
+    "message": "「Estou disposto a jogar tudo pro alto para ter você!!」"
   },
   {
     "name": "Meiya",
-    "message": "「...N-Não tentes enganar-me com tais palavras.」"
+    "message": "「...N-Não tente me enganar com essas palavras.」"
   },
   {
     "name": "Takeru",
-    "message": "「O quê!? Deixei toda a minha vida para trás para vir para aqui! Deixei a Sumika para trás! E mesmo assim não acreditas em mim!?!?」"
+    "message": "「O quê!? Deixei toda a minha vida para trás para vir até aqui! Deixei a Sumika para trás! E mesmo assim você não acredita em mim!?!?」"
   },
   {
     "name": "Meiya",
@@ -1148,31 +1148,31 @@
   },
   {
     "name": "Takeru",
-    "message": "「O tolo aqui é você! Seja sincero consigo mesmo! Quer passar o resto da vida se arrependendo disso!?」"
+    "message": "「A tola aqui é você! Seja sincera consigo mesma! Quer passar o resto da vida se arrependendo disso!?」"
   },
   {
     "name": "Meiya",
-    "message": "「...C-...Cala-te! Não te armes em esperto!」"
+    "message": "「...C-...Cale a boca! Não banque o esperto!」"
   },
   {
     "name": "Takeru",
-    "message": "「Não me estou a armar em esperto! Eu sou o homem por quem a princesa dos Mitsurugi se apaixonou!!」"
+    "message": "「Não estou bancando o esperto! Eu sou o homem por quem a princesa dos Mitsurugi se apaixonou!!」"
   },
   {
     "name": "Meiya",
-    "message": "「Cala-te... Silêncio...」"
+    "message": "「Cale-se... Silêncio...」"
   },
   {
     "name": "Takeru",
-    "message": "「Não vou permitir que vivas com esse tipo de remorsos... Não vou deixar-te assinar a tua sentença de morte desta maneira.」"
+    "message": "「Não vou permitir que você viva com esse tipo de remorso... Não vou deixar você assinar a sua sentença de morte desta maneira.」"
   },
   {
     "name": "Meiya",
-    "message": "「...Não penses que podes decidir... o que sinto. Os problemas da minha família dizem-me respeito a mim...」"
+    "message": "「...Não pense que você pode decidir... o que eu sinto. Os problemas da minha família dizem respeito a mim...」"
   },
   {
     "name": "Takeru",
-    "message": "「Para de usar a tua família como escudo. Precisas de começar a pôr-te a ti própria em primeiro lugar.」"
+    "message": "「Para de usar a sua família como escudo. Você precisa começar a se colocar em primeiro lugar.」"
   },
   {
     "name": "Meiya",
@@ -1180,7 +1180,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Se a tua família é mais importante do que o que sentimos um pelo outro, então porque raio vieste ter a minha casa para começar!?」"
+    "message": "「Se a sua família é mais importante do que o que sentimos um pelo outro, então por que diabos você veio até a minha casa para começo de conversa!?」"
   },
   {
     "name": "Meiya",
@@ -1188,7 +1188,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Tu não estavas a pensar em casar comigo todo esse tempo!?」"
+    "message": "「Você não estava pensando em se casar comigo esse tempo todo!?」"
   },
   {
     "name": "Meiya",
@@ -1196,7 +1196,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Se não por isso, por que me darias aquele anel!?\nPor que mais o deixarias em cima da minha secretária!?」"
+    "message": "「Se não por isso, por que você me daria aquele anel!?\nPor que mais o deixaria em cima da minha mesa!?」"
   },
   {
     "name": "Meiya",
@@ -1212,7 +1212,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Eu amo-te, Meiya. E não apenas porque prometi. Isso não tem nada a ver.」"
+    "message": "「Eu te amo, Meiya. E não apenas porque prometi. Isso não tem nada a ver.」"
   },
   {
     "name": "Meiya",
@@ -1227,7 +1227,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Agora, preciso que me respondas... e me digas o que sentes de verdade, genuinamente.」"
+    "message": "「Agora, preciso que você me responda... e me diga o que sente de verdade, genuinamente.」"
   },
   {
     "name": "Meiya",
@@ -1293,11 +1293,11 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Nunca mais... voltarei a deixar-te ir...」"
+    "message": "「...Nunca mais... vou deixar você ir...」"
   },
   {
     "name": "Takeru",
-    "message": "「É... Eu também não te vou largar...」"
+    "message": "「É... Eu também não vou te largar...」"
   },
   {
     "name": "Takeru",
@@ -1320,7 +1320,7 @@
     "message": "「Waaaaaghhh!!」"
   },
   {
-    "message": "Essa me cravou o cagaço!"
+    "message": "Essa me deu um cagaço!"
   },
   {
     "message": "Mas o quê... Tem um buraco no telhado...?"
@@ -1402,7 +1402,7 @@
     "message": "Eu a puxo para mais perto, e o rosto corado de Meiya se aproxima do meu."
   },
   {
-    "message": "...Sua áurea de autoridade desmorona, de uma só vez..."
+    "message": "...Sua aura de autoridade desmorona, de uma só vez..."
   },
   {
     "message": "Por causa de sua firmeza habitual, vê-la fazer uma expressão tão indecisa é extremamente atraente."
@@ -1457,7 +1457,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Você não precisa fechar os olhos com TANTAS força assim.」"
+    "message": "「Você não precisa fechar os olhos com TANTA força assim.」"
   },
   {
     "name": "Meiya",
@@ -1692,16 +1692,16 @@
   },
   {
     "name": "Meiya",
-    "message": "「Não precisas dizer isso... Hah...」"
+    "message": "「Não precisa dizer isso... Hah...」"
   },
   {
-    "message": "Quando sinto sua respiração frágil bater contra minha orelha, amasso seus seios, embora eles mal couibessem nas minhas mãos. Posso notar, mesmo através do vestido, que os seus mamilos estão ficando duros."
+    "message": "Quando sinto sua respiração frágil bater contra minha orelha, amasso seus seios, embora eles mal caibam nas minhas mãos. Posso notar, mesmo através do vestido, que os seus mamilos estão ficando duros."
   },
   {
     "message": "Tudo o que sei sobre como tratar mulheres eu aprendi em filmes pornográficos e, ainda assim, estou de algum modo conseguindo dar-lhe prazer."
   },
   {
-    "message": "A mera ideia de que minhas ações desajeitadas a estão agradando... me enche de uma sensação indescritível como um mero \"felicidade\"."
+    "message": "A mera ideia de que minhas ações desajeitadas a estão agradando... me enche de uma sensação indescritível, muito maior do que mera \"felicidade\"."
   },
   {
     "name": "Takeru",
@@ -1724,14 +1724,14 @@
     "message": "「Quero que você diga.」"
   },
   {
-    "message": "Pergunto enquanto lamber seu pescoço branco e esguio."
+    "message": "Pergunto enquanto lambo seu pescoço branco e esguio."
   },
   {
     "message": "Ela está um pouco suada, dando à sua pele maleável uma textura quase pegajosa."
   },
   {
     "name": "Meiya",
-    "message": "「Isso deveria ir sem dizer...」"
+    "message": "「Isso deveria ser óbvio...」"
   },
   {
     "name": "Takeru",
@@ -1784,7 +1784,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Eu mesmo te compro um vestido de noiva novo.\nVai dar dez a zero nesse aí. O achas disso?」"
+    "message": "「Eu mesmo te compro um vestido de noiva novo.\nVai dar dez a zero nesse aí. O que você acha disso?」"
   },
   {
     "name": "Meiya",
@@ -1890,7 +1890,7 @@
     "message": "「Mm... ah... ah...」"
   },
   {
-    "message": "Lisco atrás das orelhas dela, passo pelos lóbulos e desço pelo pescoço. Estou usando todo o meu conhecimento perverso de uma só vez para dar prazer à Meiya."
+    "message": "Lambo atrás das orelhas dela, passo pelos lóbulos e desço pelo pescoço. Estou usando todo o meu conhecimento perverso de uma só vez para dar prazer à Meiya."
   },
   {
     "message": "O corpo da Meiya é intocado e sublime... Eu quero ser aquele que vai gravar nele o primeiro prazer que ele sente."
@@ -1923,17 +1923,17 @@
     "message": "Aquilo deve ter feito cócegas..."
   },
   {
-    "message": "A Meiya está a tremer e a tentar conter-se.\nÉ incrivelmente fofo."
+    "message": "A Meiya está tremendo e tentando se conter.\nÉ incrivelmente fofo."
   },
   {
     "name": "Meiya",
     "message": "「P-...-ara...」"
   },
   {
-    "message": "Pisco a palma da mão contra a pele dela e pressiono os meus lábios contra os dela enquanto trocamos o calor dos nossos corpos."
+    "message": "Pressiono a palma da mão contra a pele dela e pressiono os meus lábios contra os dela enquanto trocamos o calor dos nossos corpos."
   },
   {
-    "message": "Depois, pego na mão que estava a usar no peito dela e passo-a pelo seu cabelo solto."
+    "message": "Depois, tiro a mão que estava usando no peito dela e passo-a pelo seu cabelo solto."
   },
   {
     "name": "Meiya",
@@ -1952,22 +1952,22 @@
     "message": "...É uma sensação misteriosa."
   },
   {
-    "message": "Consigo sentir a Meiya a acalmar-se."
+    "message": "Consigo sentir a Meiya se acalmando."
   },
   {
-    "message": "Ela é como um cachorrinho, a olhar para ti enquanto o afagas — apenas a ficar quieta e a aproveitar."
+    "message": "Ela é como um cachorrinho, olhando para você enquanto o afaga — apenas ficando quieta e aproveitando."
   },
   {
-    "message": "De algum modo... consigo perceber que, neste momento, a Meiya está a sentir-se completa e totalmente em paz com o mundo."
+    "message": "De algum modo... consigo perceber que, neste momento, a Meiya está se sentindo completa e totalmente em paz com o mundo."
   },
   {
     "message": "...Nunca a tinha visto... tão indefesa."
   },
   {
-    "message": "É isso... Tu tiveste de suportar tanta pressão, toda sozinha."
+    "message": "É isso... Você teve que suportar tanta pressão, toda sozinha."
   },
   {
-    "message": "Foste criada para preencher uma posição que não te permitia descansar nem por um segundo."
+    "message": "Você foi criada para preencher uma posição que não te permitia descansar nem por um segundo."
   },
   {
     "name": "Takeru",
@@ -1978,7 +1978,7 @@
     "message": "「Takeru... Takeru...」"
   },
   {
-    "message": "Amo-te tanto... sinto que o meu coração pode rebentar a qualquer momento. O meu corpo está a tremer... e não faço ideia do que fazer."
+    "message": "Eu te amo tanto... sinto que o meu coração pode explodir a qualquer momento. O meu corpo está tremendo... e não faço ideia do que fazer."
   },
   {
     "message": "Quero que você fique ainda mais indefesa. Quero que seja uma mulher desesperadamente fraca diante de mim."
@@ -1990,20 +1990,20 @@
     "message": "Enquanto eu vir você levando a sua vida com o seu habitual ar resoluto, saberei quem você realmente é por dentro."
   },
   {
-    "message": "Mesmo que cometas um erro, estarei bem ao teu lado...\nQuero dar-te essa segurança."
+    "message": "Mesmo que você cometa um erro, estarei bem ao seu lado...\nQuero te dar essa segurança."
   },
   {
     "message": "Os meus sentimentos andam aos saltos.\nNão consigo acompanhar a minha própria imaginação."
   },
   {
-    "message": "Consigo ouvir o meu batimento cardíaco a ecoar nos meus ouvidos e paro de me mover.\nMas... quero continuar!!"
+    "message": "Consigo ouvir o meu batimento cardíaco ecoando nos meus ouvidos e paro de me mover.\nMas... quero continuar!!"
   },
   {
     "name": "Takeru",
     "message": "「...Você tá gostando agora... Tá vendo como você ficou durinha?」"
   },
   {
-    "message": "Pisco os mamilos de Meiya com um pouco de força."
+    "message": "Belisco os mamilos de Meiya com um pouco de força."
   },
   {
     "name": "Meiya",
@@ -2050,7 +2050,7 @@
     "message": "O corpo dela se arqueia para trás enquanto ela se contorce em resposta."
   },
   {
-    "message": "E então, meus dedos chegam à roupa de cima de Meiya, cobrindo suas partes mais sensíveis."
+    "message": "E então, meus dedos chegam à roupa íntima de Meiya, cobrindo suas partes mais sensíveis."
   },
   {
     "name": "Meiya",
@@ -2064,7 +2064,7 @@
     "message": "「N-Não... Ah, não...!」"
   },
   {
-    "message": "Encontro aquela parte dela com um calor suave eapoio meus dedos sobre ela."
+    "message": "Encontro aquela parte dela com um calor suave e apoio meus dedos sobre ela."
   },
   {
     "message": "Dizem que o corpo não mente. E este é o lugar mais honesto de todos."
@@ -2170,7 +2170,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Vou tirá-las agora.」"
+    "message": "「...Vou tirá-la agora.」"
   },
   {
     "name": "Meiya",
@@ -2201,7 +2201,7 @@
     "message": "「P-Por que você está sorrindo...?」"
   },
   {
-    "message": "Meiya me pergunta uneasily, com o rosto corado de vermelho... Espera, ela está chateada comigo?"
+    "message": "Meiya me pergunta, inquieta, com o rosto corado de vermelho... Espera, ela está chateada comigo?"
   },
   {
     "name": "Takeru",
@@ -2305,7 +2305,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Eu quero que você... se gravure... em mim...」"
+    "message": "「...Eu quero que você... se grave... em mim...」"
   },
   {
     "name": "Takeru",
@@ -2393,7 +2393,7 @@
     "message": "Provando que ela confia e aceita tudo em mim..."
   },
   {
-    "message": "Nosso tesouro ir substituir..."
+    "message": "Nosso tesouro insubstituível..."
   },
   {
     "name": "Takeru",
@@ -2518,7 +2518,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「*risada*...Mais do que eu imaginava.」"
+    "message": "「*risada*... Mais do que eu imaginava.」"
   },
   {
     "message": "Os lençóis brancos e limpos estão manchados de vermelho.\nÉ isso mesmo... Eu sou o primeiro de Meiya..."
@@ -2547,7 +2547,7 @@
     "message": "「Hah... Krgh! ...Mnf...」"
   },
   {
-    "message": "Me movo devagar, através da contração.\nA dor e o prazer se misturam, fazendo Meiya soltar gemidos de aflição com a testafranzida."
+    "message": "Me movo devagar, através da contração.\nA dor e o prazer se misturam, fazendo Meiya soltar gemidos de aflição com a testa franzida."
   },
   {
     "name": "Meiya",
@@ -2971,7 +2971,7 @@
   },
   {
     "name": "Tsukuyomi",
-    "message": "「Sim, senhorita... Da daqui a duas semanas, haverá uma folga de quatro horas.」"
+    "message": "「Sim, senhorita... Daqui a duas semanas, haverá uma folga de quatro horas.」"
   },
   {
     "name": "Takeru",
@@ -2979,7 +2979,7 @@
   },
   {
     "name": "Tsukuyomi",
-    "message": "「Uhm... Dez dias atrás, foram-lhe dados três horas.」"
+    "message": "「Uhm... Dez dias atrás, foram-lhe dadas três horas.」"
   },
   {
     "name": "Takeru",

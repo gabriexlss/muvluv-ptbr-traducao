@@ -46,7 +46,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Hm? O foi que houve?」"
+    "message": "「Hm? O que foi que houve?」"
   },
   {
     "name": "Kasumi",
@@ -326,7 +326,7 @@
     "message": "「Entendi... Faz sentido.」"
   },
   {
-    "message": "Só porque algo parece legal não significa que seja prático, eu suppose..."
+    "message": "Só porque algo parece legal não significa que seja prático, eu suponho..."
   },
   {
     "name": "Marimo",
@@ -396,7 +396,7 @@
   },
   {
     "name": "Marimo",
-    "message": "「Bem, já vou indo... Eu sei que vocês estão animados, mastentem se conter. Não se atrasem para a chamada.」"
+    "message": "「Bem, já vou indo... Eu sei que vocês estão animados, mas tentem se conter. Não se atrasem para a chamada.」"
   },
   {
     "name": "Chizuru",
@@ -494,7 +494,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Nossa... É Tão bonita... E brilhante também... Será que é feita de um material diferente...?」"
+    "message": "「Nossa... É tão bonita... E brilhante também... Será que é feita de um material diferente...?」"
   },
   {
     "name": "Miki",
@@ -565,7 +565,7 @@
   },
   {
     "name": "Kamiyo",
-    "message": "「Vocês não são dignas de tocar nisso!」"
+    "message": "「Você não é digna de tocar nisso!」"
   },
   {
     "name": "Tomoe",
@@ -819,7 +819,7 @@
     "message": "「...Pelo que vale a pena, achei bem engraçado.」"
   },
   {
-    "message": "...Mas eu não estava brinando!"
+    "message": "...Mas eu não estava brincando!"
   },
   {
     "name": "Mikoto",
@@ -839,7 +839,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Chi é muito difícil de acreditar nisso...」"
+    "message": "「É muito difícil de acreditar nisso...」"
   },
   {
     "name": "Takeru",
@@ -920,7 +920,7 @@
     "message": "Ela acabou de me chamar de Shirogane Takeru?"
   },
   {
-    "message": "...Como ela sabe o meu nome?\n...É a primeira vez que os vejo neste mundo."
+    "message": "...Como ela sabe o meu nome?\n...É a primeira vez que as vejo neste mundo."
   },
   {
     "name": "Tsukuyomi",
@@ -980,7 +980,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Sério, quem 'homem morto' seria esse!?」"
+    "message": "「Sério, que 'homem morto' seria esse!?」"
   },
   {
     "name": "Tomoe",
@@ -1117,7 +1117,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...Não. Sinceramente, faço a menor ideia...」"
+    "message": "「...Não. Sinceramente, não faço a menor ideia...」"
   },
   {
     "name": "Meiya",
@@ -1267,7 +1267,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Então, por que essa coisa está aqui? A Tsukuyomi-san e os outros...」"
+    "message": "「Então, por que essa coisa está aqui? A Tsukuyomi-san e as outras...」"
   },
   {
     "name": "Meiya",
@@ -1302,10 +1302,10 @@
     "message": "「Eu sou uma parente distante... Isso é tudo.」"
   },
   {
-    "message": "A Tsukuyomi-san e os outros estão aqui porque a Meiya está."
+    "message": "A Tsukuyomi-san e as outras estão aqui porque a Meiya está."
   },
   {
-    "message": "Eles são todos membros da Guarda Real Imperial, encarregados de proteger parentes do Xogum..."
+    "message": "Elas são todas membros da Guarda Real Imperial, encarregadas de proteger parentes do Xogum..."
   },
   {
     "name": "Takeru",
@@ -1377,7 +1377,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Bem, chega de conversa. Vamos indo. Vamos se atrasar para o treinamento.」"
+    "message": "「...Bem, chega de conversa. Vamos indo. Vamos nos atrasar para o treinamento.」"
   },
   {
     "name": "Takeru",
@@ -1402,7 +1402,7 @@
     "message": "──Por que você alterou o banco de dados dos militares da ONU e se infiltrou nesta instalação!?"
   },
   {
-    "message": "──Não pôde fazer o mesmo com os bancos de dados do governo, imagino. Você não achou de verdade que ia sair impune disso, achou?」"
+    "message": "──Não pôde fazer o mesmo com os bancos de dados do governo, imagino. Você não achou de verdade que ia sair impune disso, achou?"
   },
   {
     "message": "──O que você espera conseguir se aproximando da Meiya-sama!?"
@@ -1470,7 +1470,7 @@
     "message": "──Hã?"
   },
   {
-    "message": "Já estão em cima de mim!? Caraca! Desse distância toda!?"
+    "message": "Já estão em cima de mim!? Caraca! Dessa distância toda!?"
   },
   {
     "message": "──Cancelar salto!"
@@ -1600,7 +1600,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Droga... Esses controles são tão complicados que não consigo pegar o tempo direito... Ah! Hei, já sei!」"
+    "message": "「Droga... Esses controles são tão complicados que não consigo pegar o tempo direito... Ah! Ei, já sei!」"
   },
   {
     "message": "Eu não preciso usar a alavanca esquerda pra nada quando tô avançando, então se eu puxar o gatilho, e depois puxar de volta..."
@@ -1630,7 +1630,7 @@
     "message": "「Por que você tá esticando a mão direita pra fora!?」"
   },
   {
-    "message": "Achei que tinha mandado você cortar! retalhar e picotar, caralho! Rasga essa merda em pedacinhos de robô!!!"
+    "message": "Achei que tinha mandado você cortar! Retalhar e picotar, caralho! Rasga essa merda em pedacinhos de robô!!!"
   },
   {
     "name": "Takeru",
@@ -1855,7 +1855,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Assumindo que os inimigos estejam se movendo, é. Mas até agora, eles ficaram parados... então, mesmo que a mira esteja um pouco off, vai acertar eles quando eu atirar.」"
+    "message": "「Assumindo que os inimigos estejam se movendo, é. Mas até agora, eles ficaram parados... então, mesmo que a mira esteja um pouco torta, vai acertar eles quando eu atirar.」"
   },
   {
     "name": "Marimo",
@@ -1887,7 +1887,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「É, talvez não... Minhas pernas e dedos pareceram que iam cãibrar feio ali... Ahaha...」"
+    "message": "「É, talvez não... Minhas pernas e dedos pareceram que iam dar cãibra feio ali... Ahaha...」"
   },
   {
     "name": "Marimo",
@@ -2066,7 +2066,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「....Mas é claro que estamos.」"
+    "message": "「...Mas é claro que estamos.」"
   },
   {
     "name": "Takeru",
@@ -2090,7 +2090,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「A gente vai aprender tanto sobre pilotagem com você. Tô ansioso!」"
+    "message": "「A gente vai aprender tanto sobre pilotagem com você. Tô ansiosa!」"
   },
   {
     "name": "Takeru",
@@ -2130,7 +2130,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Tá braba comigo por quê, caralho!?」"
+    "message": "「Tá brava comigo por quê, caralho!?」"
   },
   {
     "name": "Miki",

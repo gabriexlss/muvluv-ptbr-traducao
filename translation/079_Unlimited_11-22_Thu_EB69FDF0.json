@@ -60,7 +60,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Só dizendo, mas eu preferir de verdade usar aquela outra ponte.」"
+    "message": "「Só dizendo, mas eu preferiria de verdade usar aquela outra ponte.」"
   },
   {
     "name": "Meiya",
@@ -133,7 +133,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Grita não! Já ouviu aquela expressão: 'Não se manda um gênio fazer o trabalho de um idiota'?」"
+    "message": "「Tá brincando? Já ouviu aquela expressão: 'Não se manda um gênio fazer o trabalho de um idiota'?」"
   },
   {
     "name": "Chizuru",
@@ -224,7 +224,7 @@
     "message": "E agora a gente tem que se esconder atrás dessas pedras que mal servem para nos proteger..."
   },
   {
-    "message": "Que situação merdhosa, cara..."
+    "message": "Que situação merdosa, cara..."
   },
   {
     "name": "Takeru",
@@ -267,7 +267,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「...Isso é Sarcasmo, né?」"
+    "message": "「...Isso é sarcasmo, né?」"
   },
   {
     "name": "Takeru",
@@ -352,14 +352,14 @@
     "message": "........."
   },
   {
-    "message": "...*rustle*...*rustle*"
+    "message": "...*farfalhar*...*farfalhar*"
   },
   {
     "name": "Voz",
     "message": "「──Takeru.」"
   },
   {
-    "message": "*rustle*...*rustle*..."
+    "message": "*farfalhar*...*farfalhar*..."
   },
   {
     "name": "Voz",
@@ -367,7 +367,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Whuh...?」"
+    "message": "「Hã...?」"
   },
   {
     "name": "Meiya",
@@ -439,7 +439,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Huh?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Meiya",
@@ -459,7 +459,7 @@
   },
   {
     "name": "Kei",
-    "message": "　──*tap* *tap*"
+    "message": "──*tapinha* *tapinha*"
   },
   {
     "name": "Kei",
@@ -529,7 +529,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「...*ofjo*...」"
+    "message": "「...*arf*...」"
   },
   {
     "message": "...Onde está o helicóptero?"
@@ -547,7 +547,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Huh?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Takeru",
@@ -612,7 +612,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Yaaay!!」"
+    "message": "「Ebaaa!!」"
   },
   {
     "name": "Meiya",
@@ -699,7 +699,7 @@
     "message": "Não vou recuar aqui!"
   },
   {
-    "message": "Eu tenho que continuar se movendo!"
+    "message": "Eu tenho que continuar me movendo!"
   },
   {
     "name": "Takeru",
@@ -729,7 +729,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Huh?」"
+    "message": "「Hã?」"
   },
   {
     "name": "Meiya",
@@ -749,7 +749,7 @@
   },
   {
     "name": "Kei",
-    "message": "　──*tap* *tap*"
+    "message": "──*tapinha* *tapinha*"
   },
   {
     "name": "Kei",
@@ -814,7 +814,7 @@
     "message": "A vitória está tão perto que posso senti-la...! Eu com certeza não vou desistir agora!!!"
   },
   {
-    "message": "*arf*...*of*...*arf*..."
+    "message": "*arf*...*arf*...*arf*..."
   },
   {
     "name": "Takeru",
@@ -846,10 +846,10 @@
     "message": "「Qu-Que horas são!? A gente conseguiu!?」"
   },
   {
-    "message": "Droga... Será que eu fui sério o último a chegar!?"
+    "message": "Droga... Será que eu fui mesmo o último a chegar!?"
   },
   {
-    "message": "A gente conseguiu...!? grime"
+    "message": "A gente conseguiu...!?"
   },
   {
     "message": "Me diz logo!!"
@@ -907,7 +907,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Yaaay!!」"
+    "message": "「Ebaaa!!」"
   },
   {
     "name": "Meiya",
@@ -952,7 +952,7 @@
   },
   {
     "name": "Kei",
-    "message": "「...Pum. Troco.」"
+    "message": "「...Pá. Troco.」"
   },
   {
     "name": "Miki",
@@ -964,7 +964,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Wagh! Eu não!」"
+    "message": "「Uagh! Eu não!」"
   },
   {
     "name": "Miki",
@@ -972,7 +972,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Yaaagh! Tá frio!」"
+    "message": "「Aaaagh! Tá frio!」"
   },
   {
     "name": "Takeru",
@@ -1126,7 +1126,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「HUH!?」"
+    "message": "「HÃ!?」"
   },
   {
     "message": "Espera, fala sério!?"
@@ -1137,7 +1137,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Açúcar, malmequer! Vai nessa〜!」"
+    "message": "「Upa-lalá! Lá vai você〜!」"
   },
   {
     "name": "Mikoto",
@@ -1149,11 +1149,11 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Ooone!」"
+    "message": "「Uuum!」"
   },
   {
     "name": "Meiya",
-    "message": "「Twooo...!」"
+    "message": "「Dooois...!」"
   },
   {
     "name": "Kei",
@@ -1161,10 +1161,10 @@
   },
   {
     "name": "Takeru",
-    "message": "「Gwaaoogh!!」"
+    "message": "「Guaaaah!!」"
   },
   {
     "name": "Takeru",
-    "message": "　...*glug-glug-glug*..."
+    "message": "...*glub-glub-glub*..."
   }
 ]

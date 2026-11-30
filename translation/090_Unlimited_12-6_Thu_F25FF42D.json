@@ -79,7 +79,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「sei lá. Elas deram no pé depois da chamada.」"
+    "message": "「Sei lá. Elas deram no pé depois da chamada.」"
   },
   {
     "name": "Miki",
@@ -119,7 +119,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Procurar por eles não vai ajudar vocês a se formarem. Não deixem que o esquadrão inteiro fique para trás por nossa causa.」"
+    "message": "「Procurar por elas não vai ajudar vocês a se formarem. Não deixem que o esquadrão inteiro fique para trás por nossa causa.」"
   },
   {
     "name": "Meiya",
@@ -155,7 +155,7 @@
     "message": "「Pois bem...」"
   },
   {
-    "message": "Onde devo procurar...? ...Bem, acho que os quartos delas serem um bom lugar para começar."
+    "message": "Onde devo procurar...? ...Bem, acho que os quartos delas seriam um bom lugar para começar."
   },
   {
     "message": "Er, acho que vou começar com a Representante... Espera, ou talvez com a Ayamine?"
@@ -342,7 +342,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Bom, não. Mais tipo... se fosse qualquer outra briga, isso não seria nem para tanto.」"
+    "message": "「Bom, não. Mas tipo... se fosse qualquer outra briga, isso não seria nem para tanto.」"
   },
   {
     "name": "Chizuru",
@@ -465,7 +465,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「pera, sério? Você é filha do Primeiro-Ministro!?」"
+    "message": "「Espera, sério? Você é filha do Primeiro-Ministro!?」"
   },
   {
     "name": "Chizuru",
@@ -528,7 +528,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Não havia nada que eu pudesse fazer quanto a isso. De qualquer forma, ainda consegui me tornar cadete, entã o não me importo. Vou trabalhar duro para chegar ao topo... e aí vou proteger este país com minhas próprias mãos.」"
+    "message": "「Não havia nada que eu pudesse fazer quanto a isso. De qualquer forma, ainda consegui me tornar cadete, então não me importo. Vou trabalhar duro para chegar ao topo... e aí vou proteger este país com minhas próprias mãos.」"
   },
   {
     "name": "Takeru",
@@ -656,7 +656,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Ora, e daí? Só estou constatar um fato.」"
+    "message": "「Ora, e daí? Só estou constatando um fato.」"
   },
   {
     "name": "Takeru",
@@ -688,7 +688,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Por que eu não estaria? Se a gente não puder surpassá-la, nunca vamos chegar às linhas de frente. Não é como se você fosse diferente... Você vive surpreendendo ela com suas habilidades de pilotagem.」"
+    "message": "「Por que eu não estaria? Se a gente não puder superá-la, nunca vamos chegar às linhas de frente. Não é como se você fosse diferente... Você vive surpreendendo ela com suas habilidades de pilotagem.」"
   },
   {
     "name": "Takeru",
@@ -876,7 +876,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Certo. Então, se fosse a sua palavra contra a dela, quem você acha que todo mundo acreditaría?」"
+    "message": "「Certo. Então, se fosse a sua palavra contra a dela, quem você acha que todo mundo acreditaria?」"
   },
   {
     "name": "Chizuru",
@@ -900,7 +900,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Se um mal-entendidos nunca é resolvido, isso vai gerar um efeito cascata negativo em cada interação que você tiver com essa pessoa. Você só precisa... conversar com ela sobre isso.」"
+    "message": "「Se um mal-entendido nunca é resolvido, isso vai gerar um efeito cascata negativo em cada interação que você tiver com essa pessoa. Você só precisa... conversar com ela sobre isso.」"
   },
   {
     "name": "Chizuru",
@@ -1036,7 +1036,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Chizuru",
@@ -1080,7 +1080,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Marimo",
@@ -1143,7 +1143,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kei",
@@ -1219,7 +1219,7 @@
   },
   {
     "name": "Kei",
-    "message": "「Quando alguém toma uma decisão ruim, ou temos que recuar, or ser completamente aniquilados.」"
+    "message": "「Quando alguém toma uma decisão ruim, ou temos que recuar, ou ser completamente aniquilados.」"
   },
   {
     "name": "Takeru",
@@ -1247,7 +1247,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kei",
@@ -1313,7 +1313,7 @@
     "message": "「──O quê!?」"
   },
   {
-    "message": "Espera... O pai dela foi emcanado!?"
+    "message": "Espera... O pai dela foi encanado!?"
   },
   {
     "name": "Takeru",
@@ -1380,7 +1380,7 @@
   },
   {
     "name": "Kei",
-    "message": "「...Eu já me perguntei isso. É parte do motivo pelo qual eu fico Tão puta...」"
+    "message": "「...Eu já me perguntei isso. É parte do motivo pelo qual eu fico tão puta...」"
   },
   {
     "name": "Takeru",
@@ -1424,7 +1424,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Qual é... Não é como se os planos da Representante fossem Tão ruins assim...」"
+    "message": "「Qual é... Não é como se os planos da Representante fossem tão ruins assim...」"
   },
   {
     "name": "Kei",
@@ -1436,7 +1436,7 @@
   },
   {
     "name": "Kei",
-    "message": "「O que meu pai fez foi unforgivable... mas o exército? Eles são um bando de idiotas incompetentes. E ainda tiveram a audácia de nos punir pela estupidez deles.」"
+    "message": "「O que meu pai fez foi imperdoável... mas o exército? Eles são um bando de idiotas incompetentes. E ainda tiveram a audácia de nos punir pela estupidez deles.」"
   },
   {
     "name": "Takeru",
@@ -1853,7 +1853,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Marimo",
@@ -1916,7 +1916,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kei",
@@ -2186,7 +2186,7 @@
     "message": "A Ayamine... continua sendo a Ayamine."
   },
   {
-    "message": "Haha... É, óbvio. Nem sei por que tô Tão feliz com isso."
+    "message": "Haha... É, óbvio. Nem sei por que tô tão feliz com isso."
   },
   {
     "message": "...É quase como se... eu tivesse acabado de ver um relance fugaz da Ayamine que eu conheço tão bem."
@@ -2279,7 +2279,7 @@
   },
   {
     "name": "Kei",
-    "message": "「Quando alguém toma uma decisão ruim, ou temos que recuar, or ser completamente aniquilados.」"
+    "message": "「Quando alguém toma uma decisão ruim, ou temos que recuar, ou ser completamente aniquilados.」"
   },
   {
     "name": "Takeru",
@@ -2307,7 +2307,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kei",
@@ -2440,7 +2440,7 @@
   },
   {
     "name": "Kei",
-    "message": "「...Eu já me perguntei isso. É parte do motivo pelo qual eu fico Tão puta...」"
+    "message": "「...Eu já me perguntei isso. É parte do motivo pelo qual eu fico tão puta...」"
   },
   {
     "name": "Takeru",
@@ -2484,7 +2484,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Qual é... Não é como se os planos da Representante fossem Tão ruins assim...」"
+    "message": "「Qual é... Não é como se os planos da Representante fossem tão ruins assim...」"
   },
   {
     "name": "Kei",
@@ -2496,7 +2496,7 @@
   },
   {
     "name": "Kei",
-    "message": "「O que meu pai fez foi unforgivable... mas o exército? Eles são um bando de idiotas incompetentes. E ainda tiveram a audácia de nos punir pela estupidez deles.」"
+    "message": "「O que meu pai fez foi imperdoável... mas o exército? Eles são um bando de idiotas incompetentes. E ainda tiveram a audácia de nos punir pela estupidez deles.」"
   },
   {
     "name": "Takeru",
@@ -2708,7 +2708,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「«Hã?»」"
+    "message": "「Hã?」"
   },
   {
     "name": "Kei",
@@ -2862,7 +2862,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「pera, sério? Você é filha do Primeiro-Ministro!?」"
+    "message": "「Espera, sério? Você é filha do Primeiro-Ministro!?」"
   },
   {
     "name": "Chizuru",
@@ -2925,7 +2925,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Não havia nada que eu pudesse fazer quanto a isso. De qualquer forma, ainda consegui me tornar cadete, entã o não me importo. Vou trabalhar duro para chegar ao topo... e aí vou proteger este país com minhas próprias mãos.」"
+    "message": "「Não havia nada que eu pudesse fazer quanto a isso. De qualquer forma, ainda consegui me tornar cadete, então não me importo. Vou trabalhar duro para chegar ao topo... e aí vou proteger este país com minhas próprias mãos.」"
   },
   {
     "name": "Takeru",
@@ -2940,7 +2940,7 @@
     "message": "「Eu sei que não. Mas isso explica muita coisa.」"
   },
   {
-    "message": "Como a Ayamine disse... ela não é \"apenas\" umasoldada, como o resto de nós."
+    "message": "Como a Ayamine disse... ela não é \"apenas\" uma soldada, como o resto de nós."
   },
   {
     "message": "A Ayamine provavelmente já sabia de tudo isso... É por isso que ela tem preconceito contra a Representante desde o início."
@@ -2983,7 +2983,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Mas isso é de se esperar. Neste mundo, a única maneira de ter influência é subindo nos escalões. Você tem andar na linha como a soldada perfeita se quiser conseguir isso.」"
+    "message": "「Mas isso é de se esperar. Neste mundo, a única maneira de ter influência é subindo nos escalões. Você tem que andar na linha como a soldada perfeita se quiser conseguir isso.」"
   },
   {
     "name": "Takeru",
@@ -3071,7 +3071,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「A gente não fez nada além de treinamento básico, e ainda assim, tem horas que eu sinto que sou uma comandante melhor do que o nosso instrutor.」"
+    "message": "「A gente não fez nada além de treinamento básico, e ainda assim, tem horas que eu sinto que sou uma comandante melhor do que a nossa instrutora.」"
   },
   {
     "name": "Takeru",
@@ -3079,7 +3079,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Por que eu não estaria? Se a gente não puder surpassá-la, nunca vamos chegar às linhas de frente. Não é como se você fosse diferente... Você vive surpreendendo ela com suas habilidades de pilotagem.」"
+    "message": "「Por que eu não estaria? Se a gente não puder superá-la, nunca vamos chegar às linhas de frente. Não é como se você fosse diferente... Você vive surpreendendo ela com suas habilidades de pilotagem.」"
   },
   {
     "name": "Takeru",
@@ -3234,7 +3234,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「...Tanto faz. Tá bom, vou tentar me dar bem com a Ayamine. Mas vou precisar de um tempo pra pensar no quero que você faça, ok?」"
+    "message": "「...Tanto faz. Tá bom, vou tentar me dar bem com a Ayamine. Mas vou precisar de um tempo pra pensar no que quero que você faça, ok?」"
   },
   {
     "name": "Takeru",
@@ -3270,7 +3270,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Ras, você ainda não superou isso? Olha, eu não fui quem rasgou a sua regata.」"
+    "message": "「Argh, você ainda não superou isso? Olha, eu não fui quem rasgou a sua regata.」"
   },
   {
     "name": "Chizuru",
@@ -3331,7 +3331,7 @@
     "message": "Fi-Finalmente, acabou..."
   },
   {
-    "message": "Esperador um segundo... Esses caras estão invadindo totalmente o meu território, não estão!?"
+    "message": "Espera um segundo... Essas duas estão invadindo totalmente o meu território, não estão!?"
   },
   {
     "name": "Chizuru",
@@ -3374,7 +3374,7 @@
     "message": "「Mmnngh...」"
   },
   {
-    "message": "Whoa!?"
+    "message": "Uou!?"
   },
   {
     "name": "Kei",
@@ -3405,7 +3405,7 @@
     "message": "...Os peitos... Eles são macios demais!!"
   },
   {
-    "message": "...Huh...?"
+    "message": "...Hã...?"
   },
   {
     "message": "...O que...?"
@@ -3430,7 +3430,7 @@
     "message": "Agora não é hora de ter fantasias impróprias!"
   },
   {
-    "message": "...Huh...?"
+    "message": "...Hã...?"
   },
   {
     "message": "...O que...?"
@@ -3455,7 +3455,7 @@
     "message": "Agora não é hora de ter fantasias impróprias!"
   },
   {
-    "message": "...Huh...?"
+    "message": "...Hã...?"
   },
   {
     "message": "...O que...?"
@@ -3484,7 +3484,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Droga, Acordem de uma vez por todas!!」"
+    "message": "「Droga, acordem de uma vez por todas!!」"
   },
   {
     "name": "Chizuru e Kei",

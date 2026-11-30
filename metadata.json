@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.5.1",
+  "version": "2.0.0",
   "language": "pt-BR",
   "game": "Muv-Luv (Extra / Unlimited) — Steam 2016 + Director's Cut",
   "required_executable": "muvluv16.exe",
@@ -377,253 +377,253 @@
       "filename": "060_Extra_12-21_Fri_DFC99241.json",
       "entry_count": 726,
       "wait_tag_count": 0,
-      "sha256": "afadc52367cb8b8507be1886264d16cbba1fb889d97ca33f131edef581a8acbf"
+      "sha256": "0a72fc4689b09dc999cbe3a016d0206ff2dd070088ece73311c57d649f86efd6"
     },
     {
       "filename": "061_Extra_12-22_Sat_E0557B28.json",
       "entry_count": 201,
       "wait_tag_count": 0,
-      "sha256": "99fe1c2aeee9d8503f7ec3b7829d2cfc3baa8eceed53bec23aa8c62727e55bb4"
+      "sha256": "14af101de62ce44992bbffe60e5bd7851eb9281c88ca3bc2c251b2b4547046a9"
     },
     {
       "filename": "062_Extra_12-23_Sun_E0BDA6D0.json",
       "entry_count": 567,
       "wait_tag_count": 0,
-      "sha256": "db7b470792dbbfdaab4c25251cb2fde7de43e2d8e3ad367c596af46ff0bbd00b"
+      "sha256": "26f2e91ca89b1d1ca48a8775bd9c3c00b3702fd6ad733e1a53b189ead4863930"
     },
     {
       "filename": "063_Extra_Epilogue_E137F84B.json",
       "entry_count": 534,
       "wait_tag_count": 0,
-      "sha256": "6a7b462fc40edfc733611241f4c2e171650e05a0851e0f16826594bcdbef81ac"
+      "sha256": "00390313f3801eabdd75b2380d05519b9daa81636113ead8e72f6713c48bf317"
     },
     {
       "filename": "064_Extra_Epilogue_E138A98F.json",
       "entry_count": 858,
       "wait_tag_count": 0,
-      "sha256": "5b6d1bc757c09d80987420e4d49d37260ad6a6689c6cb1bcfe09e1d2449c6002"
+      "sha256": "334503c6ac329724d97591500363c5511bbaa02f6878335f00079f66605643bf"
     },
     {
       "filename": "065_Unlimited_Prologue_E369AB8F.json",
       "entry_count": 33,
       "wait_tag_count": 0,
-      "sha256": "d177f7a228e4225e656928709eaddb3492a55c3b1d24192ba22fd32e2502379a"
+      "sha256": "4b7ae20fc3b4edadca40b7cf433c3a50ef3e7170acb29aaad3db2753272a2d3c"
     },
     {
       "filename": "066_Unlimited_10-25_Thu_E369C086.json",
       "entry_count": 726,
       "wait_tag_count": 0,
-      "sha256": "86f001b291cb1ac323b65f9ceb8c98f59d2448f047920c39f27f9bc5c5e711f6"
+      "sha256": "841ffcd536e1053c7c6d4629f02219b8342d5df9f38ddf4917aa90eef8c2bdd9"
     },
     {
       "filename": "067_Unlimited_10-26_Fri_E423A6A2.json",
       "entry_count": 605,
       "wait_tag_count": 0,
-      "sha256": "8f4e3d3c100d90fe5648ca4280d658af95639a4597ca311a2ffb31251b0163c6"
+      "sha256": "e2e950853924ba87b59e9707017baf09d93d701fed2243bc47bf5410dc32ffb6"
     },
     {
       "filename": "068_Unlimited_11-1_Thu_E4D2A643.json",
       "entry_count": 794,
       "wait_tag_count": 0,
-      "sha256": "f8803b266186b6cb66bf684c6e884028c97f7493bb437d0817f20fa3f3771d7b"
+      "sha256": "e8bc75063c0701d6cf9e30b6d3099cc853a5b0e51a2025d10210b057dba0e0e4"
     },
     {
       "filename": "069_Unlimited_11-2_Fri_E5FB9A4E.json",
       "entry_count": 846,
       "wait_tag_count": 0,
-      "sha256": "f0df7f322b21edc58d7c42984f6653386cebaa04ce29e38432c49a2a30612a83"
+      "sha256": "68ecf4b96bb339bc571e96cbe9430059dc97a80ba31cb7ab2c151b92c352bf41"
     },
     {
       "filename": "070_Unlimited_11-3_Sat_E6AE137F.json",
       "entry_count": 1905,
       "wait_tag_count": 0,
-      "sha256": "a32c950f2294f69a77f48f0084784beb5bc98608c66b9700bac20bee11e27d65"
+      "sha256": "1f7399fd64466ac76c8f7a05b4012e21f34b713fa18921c7ae95977ab0d59a60"
     },
     {
       "filename": "071_Unlimited_11-4_Sun_E7581D9B.json",
       "entry_count": 2589,
       "wait_tag_count": 0,
-      "sha256": "dde3d3bbbc1761ddf1636de48c56aea94c1e5fe84ad89d9068f00b84b9ac73f2"
+      "sha256": "d515bbe1e1cf6aad47128e3d5bcfecb30b5903f358fb8e5c761f4043fded96ed"
     },
     {
       "filename": "072_Unlimited_11-11_Sun_E86BBB75.json",
       "entry_count": 381,
       "wait_tag_count": 0,
-      "sha256": "b97d682cfde93906f2cf7bf2f3897094c21719daf8d66b7ac6cafeccc11a52f5"
+      "sha256": "1a7b756d4c9a5ef503f055148f4e211ca66c6d6aabb66b941048a1a498eaefc2"
     },
     {
       "filename": "073_Unlimited_11-16_Fri_E96CA29A.json",
       "entry_count": 37,
       "wait_tag_count": 0,
-      "sha256": "d594063aa8002931844005b6b9a1656451c4ee5018729e4a17438a7ba9ab6e52"
+      "sha256": "5a72780cc8a19a5b764efca8a9766a563e1778b2cb4c32174be302d2dddc760b"
     },
     {
       "filename": "074_Unlimited_11-17_Sat_E9A049BB.json",
       "entry_count": 304,
       "wait_tag_count": 0,
-      "sha256": "f9b810c705706c57b33ec27930074ba52c24b620e954ae1f35fd8d2b603eb46f"
+      "sha256": "bbd704b69af9f82f608d9ef2f5497c431837b7329a7a9f78f3ebc10460f40c35"
     },
     {
       "filename": "075_Unlimited_11-18_Sun_EA10FDB0.json",
       "entry_count": 409,
       "wait_tag_count": 0,
-      "sha256": "ccd8ebf930ab6e359d2666cdee7e2e9ffedeaa33e5e68626f4bb519dc48ab331"
+      "sha256": "60144074c6636258b933c5256c461d6111e2d06708bbf52683302d99d166a7d7"
     },
     {
       "filename": "076_Unlimited_11-19_Mon_EA5A7AEA.json",
       "entry_count": 273,
       "wait_tag_count": 0,
-      "sha256": "fb4eb39c51067f8753c9ffded9e3413d198fcc84ebadf48b327c64539ed12963"
+      "sha256": "3ca18c1800117e7811c7e3c20c78917863394575504675a4205ea65a42dd65be"
     },
     {
       "filename": "077_Unlimited_11-20_Tue_EA7DE25D.json",
       "entry_count": 1086,
       "wait_tag_count": 0,
-      "sha256": "f44269997ce371140dd3a449055a8529b9264175a9a511e0f88814feb88a32ed"
+      "sha256": "bc9b33bdce051ddcd39e3ecb242b8094300e7f20d556f7d5e771bb61bffce290"
     },
     {
       "filename": "078_Unlimited_11-21_Wed_EADCD753.json",
       "entry_count": 358,
       "wait_tag_count": 0,
-      "sha256": "060a7d609097f09470ffb66125b39656c1f174c1be7e6e910045c08435266ce2"
+      "sha256": "c01f1915744fc57052b02b18141e149bbbd6a29be19b4c265b1238c4fa847a6a"
     },
     {
       "filename": "079_Unlimited_11-22_Thu_EB69FDF0.json",
       "entry_count": 325,
       "wait_tag_count": 0,
-      "sha256": "4d219b43e1d97ad76c5177add71f7643d4dd714a9318a03ab301393d7a457f80"
+      "sha256": "073f869ae144996db562b06c5823bec5595bef1cefc297d2aea848694ce73d01"
     },
     {
       "filename": "080_Unlimited_11-23_Fri_EBAD5ADF.json",
       "entry_count": 289,
       "wait_tag_count": 0,
-      "sha256": "332406fe80b7ee169a9e935271f9405a208b20fda2903f701b0700d32f73c0c4"
+      "sha256": "afe2cb288378937a37d3edf6822ef429dddfd103249c8b22b46d1558fb75a0fc"
     },
     {
       "filename": "081_Unlimited_11-24_Sat_EBCB1077.json",
       "entry_count": 1099,
       "wait_tag_count": 0,
-      "sha256": "de70dc68d67acebde6beae1acce08db8255c386b06ce66fff650baa11f285f9f"
+      "sha256": "c56e90a40ed43ef7c7bfc3ca86d038f9a3f6d0ffc1930b863f0c273ccd501955"
     },
     {
       "filename": "082_Unlimited_11-25_Sun_ECC6BF00.json",
       "entry_count": 153,
       "wait_tag_count": 0,
-      "sha256": "d977570d205752a8abc162e892bd3f55801e9669843a2ce5fa0b64d7a5d7d863"
+      "sha256": "42bc822517b3fbf631b0e51bd19fb491e11b7e1d285f78f901fc62d1f6f3cf9a"
     },
     {
       "filename": "083_Unlimited_11-27_Tue_ED58A5B3.json",
       "entry_count": 573,
       "wait_tag_count": 0,
-      "sha256": "ca17b9a4a3faa519f35a4aee7397bebfc7495d6b16699dee2480ede5f55ed53e"
+      "sha256": "fc4f4c2f111a2cdf72c931556ce794299db10184a07a9a47e52b3a172b9c2761"
     },
     {
       "filename": "084_Unlimited_11-28_Wed_EE30B191.json",
       "entry_count": 419,
       "wait_tag_count": 0,
-      "sha256": "e40b3bbf5c865e49322394631d65872376221e8c2ac763a801ebc401f2a0e2bd"
+      "sha256": "25f65744011748999465b324531e5d087ef6985351f2eab8c431f0960fa51dbb"
     },
     {
       "filename": "085_Unlimited_11-30_Fri_EEA2795F.json",
       "entry_count": 1131,
       "wait_tag_count": 0,
-      "sha256": "37d152b5c6a0e3c3a6decde8e084dc54c8c4bfccdaab1fb1b15188f3b20dbca2"
+      "sha256": "ae94e6b2407ee7ee64e64373dfdd4222fa7c333a37851fd39b1572e89642b98b"
     },
     {
       "filename": "086_Unlimited_12-2_Sun_F0E9F780.json",
       "entry_count": 400,
       "wait_tag_count": 0,
-      "sha256": "b8e10e7ce55312b52b87f7b15ddfa2fc4d91df59c0c37d044ebe0b8fc11adeb1"
+      "sha256": "57f97b394326917466de8486ed760909983d42033b78495d13c2ced2d13a9527"
     },
     {
       "filename": "087_Unlimited_12-3_Mon_F1F531D1.json",
       "entry_count": 262,
       "wait_tag_count": 0,
-      "sha256": "1baf2b655280306c717ca13d3c2432497486d4d54d8a292dfe7445018f5f683b"
+      "sha256": "673af93043fc9835a9d2e4afde71be8e482ac129206b0bc6c16d0cf0ea226596"
     },
     {
       "filename": "088_Unlimited_12-4_Tue_F22D8EE8.json",
       "entry_count": 57,
       "wait_tag_count": 0,
-      "sha256": "4bbe2d4be6da1a2db83fe8493e7f0c0f2e736991a7f6e803f03cd1e2002b8e93"
+      "sha256": "48c65ded5c89a5a5276d89bef235508a96ad8afb57485a04837a854c511c20c3"
     },
     {
       "filename": "089_Unlimited_12-5_Wed_F256B8F2.json",
       "entry_count": 139,
       "wait_tag_count": 0,
-      "sha256": "6dda79903847a95d6e6a2f0cf8c932b32164fabdeb9223536344069c7cc8a41e"
+      "sha256": "8c82266c1d605ff2802abe824a853da6a710adf7e2c849781d15112802588b8f"
     },
     {
       "filename": "090_Unlimited_12-6_Thu_F25FF42D.json",
       "entry_count": 920,
       "wait_tag_count": 0,
-      "sha256": "2b464ba3cb8aad637af51facc7fef39b7403b151e0f73cb0e93c917bc852c6a6"
+      "sha256": "9863d30dfbefacefdd34cb770915bf48c947ab076f855b5619bf9a3f3695f20c"
     },
     {
       "filename": "091_Unlimited_12-7_Fri_F287D4C5.json",
       "entry_count": 277,
       "wait_tag_count": 0,
-      "sha256": "fcb05157831793dea5b5797760fe7d358d090b762c582de2c75fe703d5c64a3d"
+      "sha256": "a3e0c8aab53b47b995172f8366d3b75d3bd3d1a9154d891c4a698cb01f33cec4"
     },
     {
       "filename": "092_Unlimited_12-9_Sun_F4548A6B.json",
       "entry_count": 268,
       "wait_tag_count": 0,
-      "sha256": "d707899bdf1c06c15988ecb031fb3c8e2c8aabc5006ed6a833d42a62ecbe4d85"
+      "sha256": "704de4e174a0c8bcfe5de539938e09e30c32b12dcb76cd262ae4e160a4f02741"
     },
     {
       "filename": "093_Unlimited_12-10_Mon_F4EABE34.json",
       "entry_count": 907,
       "wait_tag_count": 0,
-      "sha256": "e77c4cc53c9819274ac5bfd768cda13c5dff84a05775ac774e04ef34ea4deb92"
+      "sha256": "c443b79fb0ff094702893eeeb08141734d4c3b98ddc2571bd7802abf1917c7ed"
     },
     {
       "filename": "094_Unlimited_12-11_Tue_F753A3B3.json",
       "entry_count": 165,
       "wait_tag_count": 0,
-      "sha256": "f8e462e2a04fd680310468583bb72ac62d3c3ebd25d41ffaeb389d47c45f0271"
+      "sha256": "8539d5758457907b2ee7f00e44004b6e77f4e407d04b90c5e6c8f45ae367912b"
     },
     {
       "filename": "095_Unlimited_12-16_Sun_F7DA77E6.json",
       "entry_count": 82,
       "wait_tag_count": 0,
-      "sha256": "a2aca3caa80a22696a14fd73e18ba3e3f00545746d1a375e96272656ac24e7ac"
+      "sha256": "dce871dd8b3c4ef4b0d3ae903bd13559637c569af7c0220d0579d4738d710c4d"
     },
     {
       "filename": "096_Unlimited_12-19_Wed_F7F40287.json",
       "entry_count": 123,
       "wait_tag_count": 0,
-      "sha256": "0b65f77e52407cd5fbc85d0d456b89bd12fb2ae34c151883425528a8aae127e6"
+      "sha256": "d5efe58aaa70e21d83aff642e8659b5a70a42dcfe3cbad7f55513e9e03694c66"
     },
     {
       "filename": "097_Unlimited_12-20_Thu_F7F6711F.json",
       "entry_count": 58,
       "wait_tag_count": 0,
-      "sha256": "9c835de66e0073ad0b886117726d05534f1a6bfdf2ba173fcdcb13bb42dfcc83"
+      "sha256": "9caf0961df42f410ce42ef0096b7b6cd72a1e7edd2d1f1e164eb2f0d14ded967"
     },
     {
       "filename": "098_Unlimited_12-22_Sat_F806EEC3.json",
       "entry_count": 331,
       "wait_tag_count": 0,
-      "sha256": "0522079c6b3db94160e5a641e5fd86ecfe60881b96d6b0825ca66750357bf863"
+      "sha256": "9cb02bb67e98d59d3c976c4e04a7b73fea509416aa58d69a8442518f2bd0dbe0"
     },
     {
       "filename": "099_Unlimited_12-24_Mon_F8107CB5.json",
       "entry_count": 6631,
       "wait_tag_count": 0,
-      "sha256": "5af9e835fbf1fb65355104528f935cff5711e12127726dc141ec7fef926a2916"
+      "sha256": "8235167e1c1c5bde4e1cd7da9c80ed317f44c9dc314e771f847fa0e87180b74d"
     },
     {
       "filename": "100_Unlimited_Epilogue_F9D9BFFE.json",
       "entry_count": 2559,
       "wait_tag_count": 0,
-      "sha256": "f753847fb60046f82221820fdf48a5d0bf8735058ff3db43f0bdb3eaf773a6cc"
+      "sha256": "f190a892c8c78888faab871aaf39933cd527853d5756caa29caa12c20759c59d"
     },
     {
       "filename": "101_Scene_FC842B22.json",
       "entry_count": 120,
       "wait_tag_count": 0,
-      "sha256": "8fe6ddd9fd04c02878e5b07be1bf39bf0cbb17c87710a7a5302445287c61506e"
+      "sha256": "a0c371100603c4b0b8a53efcd90bfac745dca63b712725a357974563ad2f948e"
     }
   ]
 }

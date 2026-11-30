@@ -113,10 +113,10 @@
   },
   {
     "name": "Takeru",
-    "message": "「É-É... Todo mundo deve estar se vindo nos trancos e barrancos... Tenho certeza disso.」"
+    "message": "「É-É... Todo mundo deve estar se virando nos trancos e barrancos... Tenho certeza disso.」"
   },
   {
-    "message": "Eu tenho a impressão de ter visto relance de algo bem horrível agorinha há pouco... mas, ahr, vamos fingir que não vi nada."
+    "message": "Eu tenho a impressão de ter visto um relance de algo bem horrível agorinha há pouco... mas, ahr, vamos fingir que não vi nada."
   },
   {
     "message": "Com certeza é coisa da minha cabeça. Essa selva de merda e essa mordida de cobra de merda tão me dando febre e delírios."
@@ -130,7 +130,7 @@
     "message": "「...Sabe, um amigo meu lá de casa comia absolutamente qualquer coisa.」"
   },
   {
-    "message": "...Isso não é nem exagero. Você nem quer saber que tipo de coisa esse cara metia na bucho."
+    "message": "...Isso não é nem exagero. Você nem quer saber que tipo de coisa esse cara metia no bucho."
   },
   {
     "name": "Mikoto",
@@ -138,7 +138,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「N-É, sim. Estou bem ciente. Meus hormônios fizeram questão de me lembrar disso ontem à noite.」"
+    "message": "「É-É, sim. Estou bem ciente. Meus hormônios fizeram questão de me lembrar disso ontem à noite.」"
   },
   {
     "name": "Mikoto",
@@ -210,7 +210,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Nem fudendo. Eu só engulo inteiras e acabo logo com isso.」"
+    "message": "「Nem fodendo. Eu só engulo inteiras e acabo logo com isso.」"
   },
   {
     "name": "Mikoto",
@@ -410,7 +410,7 @@
   },
   {
     "name": "Miki",
-    "message": "「A gente também achou um fuzil de precisão anti-materiais. Só que ele só tem uma bala.」"
+    "message": "「A gente também achou um fuzil de precisão antimaterial. Só que ele só tem uma bala.」"
   },
   {
     "name": "Takeru",
@@ -431,7 +431,7 @@
     "message": "「Tudo o que a gente achou foi uma lona... Mas não vai ser muito útil.」"
   },
   {
-    "message": "Será que daria todo mundo para dormir debaixo dela junto?"
+    "message": "Será que daria pra todo mundo dormir debaixo dela junto?"
   },
   {
     "message": "..."
@@ -510,7 +510,7 @@
     "message": "...E uma porrada de armadilhas, é claro."
   },
   {
-    "message": "O ponto de evacuação não supostamente ficava a um dia de caminhada?"
+    "message": "O ponto de evacuação não ficava supostamente a um dia de caminhada?"
   },
   {
     "message": "E não ajuda nada o fato de que as armadilhas estão ficando ridiculamente complexas agora."
@@ -668,7 +668,7 @@
     "message": "「...Uou!」"
   },
   {
-    "message": "Haddala tempestade repentina! A chuva de ontem foi tipo um chuvisco comparada a isso!"
+    "message": "Mas que tempestade repentina! A chuva de ontem foi tipo um chuvisco comparada a isso!"
   },
   {
     "name": "Miki",
@@ -973,7 +973,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「Oh...\nQu-Quê foi?」"
+    "message": "「Oh...\nO-O que foi?」"
   },
   {
     "message": "...Ahn, que demora para responder é essa?"
@@ -1126,7 +1126,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「Eu diria que a sua atitude é o problema mais urgente. Deveria ter me abordado sobre isso há muito tempo, em vez de deixar seu ressentimento fester dentro de você.」"
+    "message": "「Eu diria que a sua atitude é o problema mais urgente. Deveria ter me abordado sobre isso há muito tempo, em vez de deixar seu ressentimento crescer dentro de você.」"
   },
   {
     "name": "Chizuru",
@@ -1134,7 +1134,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「Você não falava comigo desse jeito quando trabalhábamos em dupla. Isso não era algo que poderíamos ter discutido em particular?」"
+    "message": "「Você não falava comigo desse jeito quando trabalhávamos em dupla. Isso não era algo que poderíamos ter discutido em particular?」"
   },
   {
     "name": "Chizuru",
@@ -1166,7 +1166,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Nesse aspecto, você tem razão.\nReconhoço que meu comportamento tem sido distante.」"
+    "message": "「...Nesse aspecto, você tem razão.\nReconheço que meu comportamento tem sido distante.」"
   },
   {
     "name": "Miki",
@@ -1233,7 +1233,7 @@
   },
   {
     "name": "Kei",
-    "message": "「'Precisa'...0?」"
+    "message": "「'Precisa'...?」"
   },
   {
     "name": "Chizuru",
@@ -1273,7 +1273,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Quer dizer, no fim das contas, tudo o que te importa são resultados palpables, né? Então pra você é como se fosse Shogi? Tá tentando planejar tudo com vários movimentos de antecedência?」"
+    "message": "「Quer dizer, no fim das contas, tudo o que te importa são resultados palpáveis, né? Então pra você é como se fosse Shogi? Tá tentando planejar tudo com vários movimentos de antecedência?」"
   },
   {
     "name": "Meiya",
@@ -1301,7 +1301,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Sabia que a Representante tem estado Tão preocupada com você que ela me pediu expressamente para ver se você está bem? Ela não parava de falar sobre como todo mundo dependia de você.」"
+    "message": "「Sabia que a Representante tem estado tão preocupada com você que ela me pediu expressamente para ver se você está bem? Ela não parava de falar sobre como todo mundo dependia de você.」"
   },
   {
     "name": "Meiya",
@@ -1638,7 +1638,7 @@
     "message": "「De-De onde tá vindo isso...?」"
   },
   {
-    "message": "Cara... Você tá me matando com essa viagem de culpa sem intenção..."
+    "message": "Cara... Você tá me matando com esse peso na consciência sem querer..."
   },
   {
     "name": "Meiya",
@@ -1831,7 +1831,7 @@
   },
   {
     "name": "Miki",
-    "message": "「E-...Eu desculpa!」"
+    "message": "「M-...Me desculpa!」"
   },
   {
     "name": "Chizuru",
@@ -1847,7 +1847,7 @@
   },
   {
     "name": "Miki",
-    "message": "「Êin? E-Eu tô...?」"
+    "message": "「Hã? E-Eu tô...?」"
   },
   {
     "name": "Mikoto",
@@ -1952,7 +1952,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「O que significa que, no fim das contas, a gente provavelmente acabaria baseando nossa decisão em quem fizer o argumento mais convincente. Saco o que eu digo?」"
+    "message": "「O que significa que, no fim das contas, a gente provavelmente acabaria baseando nossa decisão em quem fizer o argumento mais convincente. Saca o que eu digo?」"
   },
   {
     "name": "Meiya",
@@ -2056,7 +2056,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Sim, simeeeenhora...」"
+    "message": "「Sim, senhooooora...」"
   },
   {
     "name": "Chizuru",
@@ -2104,7 +2104,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Se vai ser assim, pra que diabos se dar ao trabalho de pedir nossa opinião no início das contas? Nem parece que isso vai mudar alguma coisa...」"
+    "message": "「Se vai ser assim, pra que diabos se dar ao trabalho de pedir nossa opinião para começo de conversa? Nem parece que isso vai mudar alguma coisa...」"
   },
   {
     "name": "Chizuru",
@@ -2231,7 +2231,7 @@
     "message": "E ainda por cima se diverte enquanto faz isso...? Falar em matar dois coelhos com uma cajadada só."
   },
   {
-    "message": "Depois de vivenciar aquilo, quem voltaria a se divertir só por diversão? aquilo provavelmente fez com que brincar de malabarismo, bolinhas de gude ou kendama parecesse totalmente sem sentido para ela. Caramba, até mesmo ter uma conversa casual."
+    "message": "Depois de vivenciar aquilo, quem voltaria a se divertir só por diversão? Aquilo provavelmente fez com que brincar de malabarismo, bolinhas de gude ou kendama parecesse totalmente sem sentido para ela. Caramba, até mesmo ter uma conversa casual."
   },
   {
     "message": "Tudo o que importa é se algo traz ou não benefícios tangíveis... Ela precisa ver um propósito no que está fazendo."
@@ -2258,7 +2258,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Eu não acho que vocês tenham nada a ver com o motivo de a Representante estar Tão na defensiva.」"
+    "message": "「Eu não acho que vocês tenham nada a ver com o motivo de a Representante estar tão na defensiva.」"
   },
   {
     "name": "Mikoto",
@@ -2282,7 +2282,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Então, quando a gente vê a Meiya ficar frustrada, a gente fica frustrado também, porque não entende o motivo. Então, quem está errada?」"
+    "message": "「Então, quando a gente vê a Meiya ficar frustrada, a gente fica frustrado também, porque não entende o motivo. Então, quem está errado?」"
   },
   {
     "name": "Meiya",
@@ -2294,7 +2294,7 @@
   },
   {
     "name": "Mikoto",
-    "message": "「Errr...」"
+    "message": "「Érr...」"
   },
   {
     "name": "Takeru",
@@ -2710,7 +2710,7 @@
     "message": "Droga, Ayamine... Você não pode simplesmente ficar calada numa hora dessas!"
   },
   {
-    "message": "Você só está dando mais motivos para ela ficar P.U. da vida com você!"
+    "message": "Você só está dando mais motivos para ela ficar P da vida com você!"
   },
   {
     "message": "Diga alguma coisa... Qualquer coisa!"
@@ -2721,7 +2721,7 @@
   },
   {
     "name": "Miki",
-    "message": "「E-Err... Eu não acho que essa seja a melhor forma de...」"
+    "message": "「H-Hã... Eu não acho que essa seja a melhor forma de...」"
   },
   {
     "name": "Chizuru",
@@ -2792,7 +2792,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「...Eu entendo o que a Ayamine quer dizer. Mas me permita esclarecer... Como você está decidindo o que é significativo e o qual é 'útil'? Qual é o seu objetivo ao fazer isso?」"
+    "message": "「...Eu entendo o que a Ayamine quer dizer. Mas me permita esclarecer... Como você está decidindo o que é significativo e o que é 'útil'? Qual é o seu objetivo ao fazer isso?」"
   },
   {
     "name": "Kei",
@@ -2822,7 +2822,7 @@
     "message": "E ainda por cima se diverte enquanto faz isso...? Falar em matar dois coelhos com uma cajadada só."
   },
   {
-    "message": "Depois de vivenciar aquilo, quem voltaria a se divertir só por diversão? aquilo provavelmente fez com que brincar de malabarismo, bolinhas de gude ou kendama parecesse totalmente sem sentido para ela. Caramba, até mesmo ter uma conversa casual."
+    "message": "Depois de vivenciar aquilo, quem voltaria a se divertir só por diversão? Aquilo provavelmente fez com que brincar de malabarismo, bolinhas de gude ou kendama parecesse totalmente sem sentido para ela. Caramba, até mesmo ter uma conversa casual."
   },
   {
     "message": "Tudo o que importa é se algo traz ou não benefícios tangíveis... se tem um \"propósito\"."
@@ -2905,7 +2905,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「Nós temos que escapar juntos, ou vocês vão reprovar junto com o resto de nós.」"
+    "message": "「Nós temos que escapar juntos, ou você vai reprovar junto com o resto de nós.」"
   },
   {
     "name": "Kei",
@@ -2949,7 +2949,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「No exército, a gente obedece às ordens dos superiores, não é? Se mandarem você morrer, você morre, não é? Então por que não simplesmente ordenam que ela cala a boca?」"
+    "message": "「No exército, a gente obedece às ordens dos superiores, não é? Se mandarem você morrer, você morre, não é? Então por que não simplesmente ordenam que ela cale a boca?」"
   },
   {
     "name": "Chizuru",
@@ -3237,7 +3237,7 @@
   },
   {
     "name": "Takeru",
-    "message": "「O foi?」"
+    "message": "「O que foi?」"
   },
   {
     "name": "Kei",
@@ -3264,7 +3264,7 @@
     "message": "「...Ê?」"
   },
   {
-    "message": "Droga... Como se houvesse pelo o que me agradecer... Cara, minha consciência está me matando..."
+    "message": "Droga... Como se houvesse pelo que me agradecer... Cara, minha consciência está me matando..."
   },
   {
     "name": "Meiya",
@@ -3445,7 +3445,7 @@
   },
   {
     "name": "Miki",
-    "message": "「A-Um... Não é bem...」"
+    "message": "「H-Hã... Não é bem...」"
   },
   {
     "name": "Kei",
@@ -3626,14 +3626,14 @@
     "message": "「......」"
   },
   {
-    "message": "Esse fuzil é maior do que ele. Estou impressionado que consiga mantê-lo tão firme..."
+    "message": "Esse fuzil é maior do que ela. Estou impressionado que consiga mantê-lo tão firme..."
   },
   {
     "name": "Chizuru",
     "message": "「Obrigada. Foi esplêndido.」"
   },
   {
-    "message": "Cara... Imagino por que todo mundo diz que ele tem mira de azeviche."
+    "message": "Cara... Imagino por que todo mundo diz que ela tem uma mira certeira."
   },
   {
     "name": "Takeru",
@@ -3853,14 +3853,14 @@
   },
   {
     "name": "Chizuru",
-    "message": "「Estamos divididos exatamente ao meio... então acho que teremos que deixar o Shirogane dar Pitaco também.」"
+    "message": "「Estamos divididos exatamente ao meio... então acho que teremos que deixar o Shirogane dar pitaco também.」"
   },
   {
     "name": "Takeru",
     "message": "「Certo então...」"
   },
   {
-    "message": "Espera. Ei! O que supone que isso quer dizer!?"
+    "message": "Espera. Ei! O que isso deveria querer dizer!?"
   },
   {
     "name": "Chizuru",
@@ -3985,7 +3985,7 @@
     "message": "「Ah, entendi. Faz sentido, eu acho.」"
   },
   {
-    "message": "Cara... Imagino por que todo mundo diz que ele tem mira de azeviche."
+    "message": "Cara... Imagino por que todo mundo diz que ela tem uma mira certeira."
   },
   {
     "name": "Takeru",
@@ -3993,7 +3993,7 @@
   },
   {
     "name": "Chizuru",
-    "message": "「É um fuzil antimateriais.\nUma bala desse calibre não é necessária se você só está atirando em humanos.」"
+    "message": "「É um fuzil antimaterial.\nUma bala desse calibre não é necessária se você só está atirando em humanos.」"
   },
   {
     "name": "Takeru",
@@ -4025,7 +4025,7 @@
   },
   {
     "name": "Meiya",
-    "message": "「É possível que encontremos mais munição, mas ela é grande e pesada. Acredito que devíamos deixá-la para trás.」"
+    "message": "「É possível que encontremos mais munição, mas ele é grande e pesado. Acredito que devíamos deixá-lo para trás.」"
   },
   {
     "name": "Chizuru",
